@@ -1,0 +1,2099 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR lynbro aps
+# This file is distributed under the same license as the Lynbro SEO package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+# AUTO-GENERATED AI DRAFT. Legal/consent wording should be reviewed by a native speaker / legal counsel before relying on it.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Lynbro SEO Schema 1.4.0\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-11-18 04:25+0100\n"
+"PO-Revision-Date: 2026-06-03 00:00+0000\n"
+"Last-Translator: Lynbro AI draft <noreply@lynbro.dk>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: da_DK\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: admin/assistant.php:33 admin/menu.php:26
+msgid "SEO assistant"
+msgstr "SEO-assistent"
+
+#: admin/assistant.php:39
+msgid ""
+"The assistant proposes, you decide. Every proposal says why it is being "
+"made, and everything you accept can be undone."
+msgstr ""
+"Assistenten foreslår, du beslutter. Hvert forslag fortæller, hvorfor det "
+"bliver lavet, og alt, du accepterer, kan fortrydes."
+
+#: admin/assistant.php:43
+msgid "Look at this site"
+msgstr "Se dette websted"
+
+#: admin/assistant.php:45
+msgid "Undo everything the assistant did"
+msgstr "Fortryd alt, hvad assistenten gjorde"
+
+#: admin/assistant.php:53
+msgid "Descriptions written for you"
+msgstr "Beskrivelser skrevet til dig"
+
+#: admin/assistant.php:60
+msgid ""
+"This part needs an OpenAI key of your own. It is off until you enter one, "
+"and the key is used from this server only — nothing is sent to Lynbro."
+msgstr ""
+"Denne del kræver din egen OpenAI-nøgle. Den er slået fra, indtil du "
+"indtaster en, og nøglen bruges kun fra denne server – intet sendes til "
+"Lynbro."
+
+#: admin/assistant.php:65
+msgid "Every published page already has a description. Nothing to write."
+msgstr ""
+"Hver offentliggjort side har allerede en beskrivelse. Der er intet at "
+"skrive."
+
+#: admin/assistant.php:74
+#, php-format
+msgid ""
+"%1$d page has no description. Writing them costs %2$d request to OpenAI, "
+"billed to your own account."
+msgid_plural ""
+"%1$d pages have no description. Writing them costs %2$d request to OpenAI, "
+"billed to your own account."
+msgstr[0] ""
+"%1$d side mangler en beskrivelse. Det koster %2$d anmodning til OpenAI at "
+"skrive dem, og det faktureres på din egen konto."
+msgstr[1] ""
+"%1$d sider mangler en beskrivelse. Det koster %2$d anmodning til OpenAI at "
+"skrive dem, og det faktureres på din egen konto."
+
+#: admin/assistant.php:84
+msgid "Write drafts for these pages"
+msgstr "Skriv udkast til disse sider"
+
+#: admin/assistant.php:87
+msgid "Connection"
+msgstr "Forbindelse"
+
+#: admin/assistant.php:92
+msgid "OpenAI"
+msgstr "OpenAI"
+
+#: admin/assistant.php:92
+msgid "Let the assistant call OpenAI with my key"
+msgstr "Lad assistenten kalde OpenAI med min nøgle"
+
+#: admin/assistant.php:95
+msgid "OpenAI API key"
+msgstr "OpenAI API-nøgle"
+
+#: admin/assistant.php:97
+msgid ""
+"Your own key, stored on this site and sent only to api.openai.com. Leave the"
+" masked value alone to keep the key you already have; clear the field to "
+"remove it."
+msgstr ""
+"Din egen nøgle, gemt på dette websted og sendt kun til api.openai.com. Lad "
+"den maskerede værdi stå, hvis du vil beholde nøglen, du allerede har; ryd "
+"feltet for at fjerne den."
+
+#: admin/assistant.php:99
+msgid "Model"
+msgstr "Model"
+
+#: admin/assistant.php:101
+msgid "Save connection"
+msgstr "Gem forbindelse"
+
+#: admin/assistant.php:105
+msgid "Test the key"
+msgstr "Test nøglen"
+
+#: admin/assistant.php:123
+msgid "Proposals"
+msgstr "Forslag"
+
+#: admin/assistant.php:127
+msgid "Change"
+msgstr "Ændring"
+
+#: admin/assistant.php:128
+msgid "Why"
+msgstr "Hvorfor"
+
+#: admin/assistant.php:129 admin/import.php:113 admin/import.php:214
+msgid "Now"
+msgstr "Nu"
+
+#: admin/assistant.php:150
+msgid "not set"
+msgstr "ikke angivet"
+
+#: admin/assistant.php:156
+msgid "Apply the ticked proposals"
+msgstr "Anvend de markerede forslag"
+
+#: admin/assistant.php:173
+#, php-format
+msgid "Keep out of search results: %s"
+msgstr "Udelad fra søgeresultater: %s"
+
+#: admin/assistant.php:180
+#, php-format
+msgid "Set %1$s to “%2$s”"
+msgstr "Sæt %1$s til “%2$s”"
+
+#: admin/assistant.php:188
+#, php-format
+msgid "Describe “%1$s” as: %2$s"
+msgstr "Beskriv “%1$s” som: %2$s"
+
+#: admin/assistant.php:233
+msgid "You do not have permission to use the SEO assistant."
+msgstr "Du har ikke tilladelse til at bruge SEO-assistenten."
+
+#: admin/assistant.php:246
+msgid "Here is what the site looks like from a search engine's side."
+msgstr "Her er, hvordan webstedet ser ud fra en søgemaskines side."
+
+#: admin/assistant.php:247
+msgid "Nothing to propose — the settings that matter are already filled in."
+msgstr "Intet at foreslå – de relevante indstillinger er allerede udfyldt."
+
+#: admin/assistant.php:263
+#, php-format
+msgid "%d description drafted. Nothing has been saved yet."
+msgid_plural "%d descriptions drafted. Nothing has been saved yet."
+msgstr[0] "%d beskrivelse klargjort. Intet er gemt endnu."
+msgstr[1] "%d beskrivelser klargjort. Intet er gemt endnu."
+
+#: admin/assistant.php:278
+#, php-format
+msgid "%d change applied. You can undo it from this screen."
+msgid_plural "%d changes applied. You can undo them from this screen."
+msgstr[0] "%d ændring anvendt. Du kan fortryde den fra denne skærm."
+msgstr[1] "%d ændringer anvendt. Du kan fortryde dem fra denne skærm."
+
+#: admin/assistant.php:290
+#, php-format
+msgid "%d change undone."
+msgid_plural "%d changes undone."
+msgstr[0] "%d ændring fortrudt."
+msgstr[1] "%d ændringer fortrudt."
+
+#: admin/assistant.php:302
+msgid "The key works."
+msgstr "Nøglen virker."
+
+#: admin/assistant.php:306 admin/import.php:402 admin/import.php:431
+msgid "Unknown step."
+msgstr "Ukendt trin."
+
+#: admin/import.php:30
+msgid "Import SEO data"
+msgstr "Importér SEO-data"
+
+#: admin/import.php:42
+msgid ""
+"No data from Yoast SEO, Rank Math, All in One SEO, SEOPress or The SEO "
+"Framework was found on this site, so there is nothing to import."
+msgstr ""
+"Der blev ikke fundet data fra Yoast SEO, Rank Math, All in One SEO, SEOPress"
+" eller The SEO Framework på dette websted, så der er intet at importere."
+
+#: admin/import.php:49
+msgid "From Yoast SEO"
+msgstr "Fra Yoast SEO"
+
+#: admin/import.php:51
+msgid "1. What is there"
+msgstr "1. Hvad der findes"
+
+#: admin/import.php:55
+msgid "Posts and pages with their own SEO data"
+msgstr "Indlæg og sider med egne SEO-data"
+
+#: admin/import.php:60
+msgid "Meta rows in total"
+msgstr "Metarækker i alt"
+
+#: admin/import.php:72
+msgid "Terms with their own SEO data"
+msgstr "Taksonomier med egne SEO-data"
+
+#: admin/import.php:77
+msgid "Site settings (titles, indexing, social)"
+msgstr "Webstedsindstillinger (titler, indeksering, socialt)"
+
+#: admin/import.php:78
+msgid "found"
+msgstr "fundet"
+
+#: admin/import.php:78
+msgid "none"
+msgstr "ingen"
+
+#: admin/import.php:82
+msgid "2. Backup"
+msgstr "2. Sikkerhedskopi"
+
+#: admin/import.php:89
+#, php-format
+msgid "Snapshot taken %1$s, %2$s KB — checked and readable."
+msgstr "Snapshot taget %1$s, %2$s KB – kontrolleret og læsbart."
+
+#: admin/import.php:98
+msgid ""
+"No snapshot yet. The import takes one automatically, but taking it yourself "
+"first means you can check it before anything changes."
+msgstr ""
+"Intet snapshot endnu. Importen tager automatisk et, men hvis du tager det "
+"selv først, kan du tjekke det, før noget ændres."
+
+#: admin/import.php:101
+msgid "Take a snapshot"
+msgstr "Tag et snapshot"
+
+#: admin/import.php:103
+msgid "3. Dry run"
+msgstr "3. Testkørsel"
+
+#: admin/import.php:106
+msgid ""
+"Reads everything, writes nothing, and shows the first five rows as \"before "
+"→ after\"."
+msgstr ""
+"Læser alt, skriver intet og viser de første fem rækker som \"før → efter\"."
+
+#: admin/import.php:108 admin/import.php:231
+msgid "Show me what would change"
+msgstr "Vis mig, hvad der ville ændre sig"
+
+#: admin/import.php:113 admin/import.php:214
+msgid "Page"
+msgstr "Side"
+
+#: admin/import.php:113 admin/import.php:214
+msgid "Field"
+msgstr "Felt"
+
+#: admin/import.php:113 admin/import.php:214
+msgid "After import"
+msgstr "Efter import"
+
+#: admin/import.php:122 admin/import.php:223
+msgid "(kept as it is)"
+msgstr "(beholdt som det er)"
+
+#: admin/import.php:129
+msgid "4. Pilot"
+msgstr "4. Pilot"
+
+#: admin/import.php:132
+msgid ""
+"Imports two posts for real, so you can open them and check the result before"
+" the rest follows."
+msgstr ""
+"Importerer to indlæg for alvor, så du kan åbne dem og tjekke resultatet, før"
+" resten følger."
+
+#: admin/import.php:134 admin/import.php:232
+msgid "Import two posts"
+msgstr "Importér to indlæg"
+
+#: admin/import.php:136
+msgid "5. Import everything"
+msgstr "5. Importér alt"
+
+#: admin/import.php:139
+msgid ""
+"Runs in batches and can be repeated safely: anything already imported is "
+"left alone, and anything you typed yourself is never overwritten."
+msgstr ""
+"Kører i batches og kan trygt gentages: alt, der allerede er importeret, "
+"lades være, og alt, du selv har skrevet, overskrives aldrig."
+
+#: admin/import.php:141 admin/import.php:233
+msgid "Import all of it"
+msgstr "Importér det hele"
+
+#: admin/import.php:143
+msgid "6. Check afterwards"
+msgstr "6. Tjek bagefter"
+
+#: admin/import.php:144
+msgid "Count both sides"
+msgstr "Tæl begge sider"
+
+#: admin/import.php:146
+msgid "Undo"
+msgstr "Fortryd"
+
+#: admin/import.php:153
+#, php-format
+msgid "Last run %1$s changed %2$s posts. Undo puts every one of them back."
+msgstr ""
+"Sidste kørsel %1$s ændrede %2$s indlæg. Fortryd sætter dem alle tilbage."
+
+#: admin/import.php:160
+msgid "Undo the import"
+msgstr "Fortryd importen"
+
+#: admin/import.php:164
+msgid ""
+"Yoast's own data is never modified or deleted by any of this. If you change "
+"your mind, its rows are exactly where they were."
+msgstr ""
+"Yoasts egne data ændres eller slettes aldrig af noget af dette. Hvis du "
+"ombestemmer dig, ligger rækkerne præcis, hvor de var."
+
+#: admin/import.php:186
+#, php-format
+msgid "From %s"
+msgstr "Fra %s"
+
+#: admin/import.php:196
+#, php-format
+msgid ""
+"%1$s and %2$s have their own titles, descriptions or indexing rules there."
+msgstr ""
+"%1$s og %2$s har deres egne titler, beskrivelser eller indekseringsregler "
+"der."
+
+#: admin/import.php:199
+#, php-format
+msgid "%s post or page"
+msgid_plural "%s posts and pages"
+msgstr[0] "%s indlæg eller side"
+msgstr[1] "%s indlæg og sider"
+
+#: admin/import.php:204
+#, php-format
+msgid "%s category or tag"
+msgid_plural "%s categories or tags"
+msgstr[0] "%s kategori eller tag"
+msgstr[1] "%s kategorier eller tags"
+
+#: admin/import.php:241
+#, php-format
+msgid "Last run %1$s changed %2$s post."
+msgid_plural "Last run %1$s changed %2$s posts."
+msgstr[0] "Seneste kørsel %1$s ændrede %2$s indlæg."
+msgstr[1] "Seneste kørsel %1$s ændrede %2$s indlæg."
+
+#: admin/import.php:251
+msgid "Undo these imports"
+msgstr "Fortryd disse importer"
+
+#: admin/import.php:255
+msgid ""
+"The other plugin's own data is never modified or deleted. Values you typed "
+"in this plugin's boxes are never overwritten."
+msgstr ""
+"Det andet plugins egne data bliver aldrig ændret eller slettet. Værdier, du "
+"selv har skrevet i dette plugins felter, bliver aldrig overskrevet."
+
+#: admin/import.php:267 includes/class-meta-box.php:26
+#: includes/class-meta-box.php:247
+msgid "SEO title"
+msgstr "SEO-titel"
+
+#: admin/import.php:268 includes/class-meta-box.php:31
+#: includes/class-meta-box.php:252
+msgid "Meta description"
+msgstr "Metabeskrivelse"
+
+#: admin/import.php:269
+msgid "Focus keyword"
+msgstr "Fokussøgeord"
+
+#: admin/import.php:270 includes/class-meta-box.php:41
+msgid "Canonical URL"
+msgstr "Kanonomisk URL"
+
+#: admin/import.php:271 includes/class-meta-box.php:46
+msgid "Social title"
+msgstr "Social titel"
+
+#: admin/import.php:272 includes/class-meta-box.php:51
+msgid "Social description"
+msgstr "Social beskrivelse"
+
+#: admin/import.php:273
+msgid "Social image"
+msgstr "Billede til sociale medier"
+
+#: admin/import.php:274
+msgid "Hide from search engines (noindex)"
+msgstr "Skjul for søgemaskiner (noindex)"
+
+#: admin/import.php:275
+msgid "Do not follow links (nofollow)"
+msgstr "Følg ikke links (nofollow)"
+
+#: admin/import.php:276
+msgid "Index even if the rules say no"
+msgstr "Indeksér, selv om reglerne siger nej"
+
+#: admin/import.php:282
+msgid "Primary term"
+msgstr "Primær term"
+
+#: admin/import.php:327
+msgid "You do not have permission to import SEO data."
+msgstr "Du har ikke tilladelse til at importere SEO-data."
+
+#: admin/import.php:345
+msgid "The snapshot could not be written. Nothing else was done."
+msgstr "Snapshot kunne ikke skrives. Der blev ikke gjort noget andet."
+
+#: admin/import.php:350
+msgid "Snapshot taken and checked."
+msgstr "Snapshot taget og kontrolleret."
+
+#: admin/import.php:351
+msgid "Size, KB"
+msgstr "Størrelse, KB"
+
+#: admin/import.php:357 admin/import.php:443
+msgid "Dry run finished. Nothing was written."
+msgstr "Testkørslen er færdig. Der blev ikke skrevet noget."
+
+#: admin/import.php:367 admin/import.php:444
+msgid "Two posts imported. Open them and check before running the rest."
+msgstr "To indlæg importeret. Åbn dem og tjek, før du kører resten."
+
+#: admin/import.php:372 admin/import.php:445
+msgid "Import finished."
+msgstr "Importen er færdig."
+
+#: admin/import.php:379
+msgid "Counted from the database, both sides."
+msgstr "Talt fra databasen, begge sider."
+
+#: admin/import.php:381
+msgid "Yoast titles"
+msgstr "Yoast-titler"
+
+#: admin/import.php:382
+msgid "Lynbro titles"
+msgstr "Lynbro-titler"
+
+#: admin/import.php:383
+msgid "Yoast descriptions"
+msgstr "Yoast-beskrivelser"
+
+#: admin/import.php:384
+msgid "Lynbro descriptions"
+msgstr "Lynbro-beskrivelser"
+
+#: admin/import.php:393 admin/import.php:422
+msgid "Import undone."
+msgstr "Importen er fortrudt."
+
+#: admin/import.php:395 admin/import.php:424
+msgid "Values removed"
+msgstr "Værdier fjernet"
+
+#: admin/import.php:396 admin/import.php:425
+msgid "Values restored"
+msgstr "Værdier gendannet"
+
+#: admin/import.php:458
+msgid "Posts looked at"
+msgstr "Indlæg set"
+
+#: admin/import.php:459
+msgid "Posts changed"
+msgstr "Indlæg ændret"
+
+#: admin/import.php:460
+msgid "Values written"
+msgstr "Værdier skrevet"
+
+#: admin/import.php:461
+msgid "Left as they were"
+msgstr "Ladt uændret"
+
+#: admin/import.php:462
+msgid "Terms changed"
+msgstr "Termer ændret"
+
+#: admin/import.php:463 admin/import.php:466
+msgid "Settings imported"
+msgstr "Indstillinger importeret"
+
+#: admin/menu.php:21 admin/settings.php:85
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr "SEO"
+
+#: admin/menu.php:22 admin/settings.php:184
+msgid "SEO settings"
+msgstr "SEO-indstillinger"
+
+#: admin/menu.php:23 admin/menu.php:54 admin/settings.php:512
+msgid "Verification"
+msgstr "Verificering"
+
+#: admin/menu.php:24 admin/settings.php:312
+msgid "SEO indexing"
+msgstr "SEO-indeksering"
+
+#: admin/menu.php:25
+msgid "SEO import"
+msgstr "SEO-import"
+
+#: admin/menu.php:52
+msgid "Overview"
+msgstr "Oversigt"
+
+#: admin/menu.php:53
+msgid "Settings"
+msgstr "Indstillinger"
+
+#: admin/menu.php:55
+msgid "Indexing"
+msgstr "Indeksering"
+
+#: admin/menu.php:56
+msgid "Import"
+msgstr "Import"
+
+#: admin/menu.php:57
+msgid "Assistant"
+msgstr "Assistent"
+
+#: admin/menu.php:79
+msgid "You do not have permission to manage SEO settings."
+msgstr "Du har ikke tilladelse til at administrere SEO-indstillinger."
+
+#: admin/menu.php:97
+#, php-format
+msgid ""
+"%s is active, so Lynbro SEO is not writing anything to the front end. That "
+"is deliberate: two SEO plugins in one page produce duplicate tags. Import "
+"your settings first, check them, then deactivate the other plugin."
+msgstr ""
+"%s er aktiv, så Lynbro SEO skriver ikke noget til front-end. Det er "
+"tilsigtet: to SEO-plugins på samme side giver duplikerede tags. Importér "
+"dine indstillinger først, tjek dem, og deaktivér derefter det andet plugin."
+
+#: admin/menu.php:107
+msgid ""
+"Lynbro SEO is handling titles, meta tags, breadcrumbs, schema and the "
+"sitemap on this site."
+msgstr ""
+"Lynbro SEO håndterer titler, metatags, brødkrummer, schema og sitemapet på "
+"dette websted."
+
+#: admin/settings.php:97
+#, php-format
+msgid "Yoast SEO data found on this site: %d row."
+msgid_plural "Yoast SEO data found on this site: %d rows."
+msgstr[0] "Der er fundet Yoast SEO-data på dette websted: %d række."
+msgstr[1] "Der er fundet Yoast SEO-data på dette websted: %d rækker."
+
+#: admin/settings.php:102
+msgid "Import it"
+msgstr "Importér det"
+
+#: admin/settings.php:108
+msgid "Publisher named"
+msgstr "Udgiver angivet"
+
+#: admin/settings.php:110
+msgid "Without it, search engines see pages with no owner."
+msgstr "Uden det ser søgemaskiner sider uden ejer."
+
+#: admin/settings.php:113
+msgid "Logo set"
+msgstr "Logo angivet"
+
+#: admin/settings.php:115
+msgid "The logo is what appears beside the site in results."
+msgstr "Logoet er det, der vises ved siden af webstedet i resultater."
+
+#: admin/settings.php:118 admin/settings.php:236
+msgid "Front page description"
+msgstr "Forsidebeskrivelse"
+
+#: admin/settings.php:120
+msgid "Otherwise the snippet is whatever Google picks."
+msgstr "Ellers er uddraget det, Google vælger."
+
+#: admin/settings.php:123
+msgid "Share image"
+msgstr "Delingsbillede"
+
+#: admin/settings.php:125
+msgid "Used when a page without a featured image is shared."
+msgstr "Bruges, når en side uden fremhævet billede deles."
+
+#: admin/settings.php:128
+msgid "Indexing rules set"
+msgstr "Indekseringsregler angivet"
+
+#: admin/settings.php:130
+msgid "Author and date archives usually duplicate the blog."
+msgstr "Forfatter- og datoarkiver duplikerer normalt bloggen."
+
+#: admin/settings.php:134
+msgid "Status"
+msgstr "Status"
+
+#: admin/settings.php:146
+msgid "What this site publishes"
+msgstr "Hvad dette websted udgiver"
+
+#: admin/settings.php:151
+msgid "sitemap.xml"
+msgstr "sitemap.xml"
+
+#: admin/settings.php:156
+msgid "robots.txt"
+msgstr "robots.txt"
+
+#: admin/settings.php:162 admin/settings.php:249 admin/settings.php:256
+msgid "llms.txt"
+msgstr "llms.txt"
+
+#: admin/settings.php:192
+msgid "Who publishes this site"
+msgstr "Hvem udgiver dette websted"
+
+#: admin/settings.php:197
+msgid "This site belongs to"
+msgstr "Dette websted tilhører"
+
+#: admin/settings.php:199
+msgid "An organisation"
+msgstr "En organisation"
+
+#: admin/settings.php:200
+msgid "A person"
+msgstr "En person"
+
+#: admin/settings.php:203
+msgid ""
+"Decides whether the schema graph describes an Organization or a Person."
+msgstr ""
+"Bestemmer, om schema-grafen beskriver en organisation eller en person."
+
+#: admin/settings.php:205
+msgid "Name"
+msgstr "Navn"
+
+#: admin/settings.php:205
+msgid "Falls back to the site title when empty."
+msgstr "Falder tilbage til webstedets titel, når den er tom."
+
+#: admin/settings.php:206
+msgid "Also known as"
+msgstr "Også kendt som"
+
+#: admin/settings.php:206
+msgid "A second name the business trades under. Published as alternateName."
+msgstr "Et andet navn, virksomheden bruger. Offentliggøres som alternateName."
+
+#: admin/settings.php:207
+msgid "Logo URL"
+msgstr "Logo-URL"
+
+#: admin/settings.php:207
+msgid "Square or wide, at least 112px on the shorter side."
+msgstr "Kvadratisk eller bredt, mindst 112 px på den korteste side."
+
+#: admin/settings.php:209
+msgid "Not a physical business"
+msgstr "Ikke en fysisk virksomhed"
+
+#: admin/settings.php:213
+msgid "Local business type"
+msgstr "Lokal virksomhedstype"
+
+#: admin/settings.php:213
+msgid ""
+"Adds the local-business type alongside Organization, which is what makes "
+"address and opening hours eligible for local results."
+msgstr ""
+"Tilføjer typen lokal virksomhed ved siden af Organization, hvilket gør "
+"adresse og åbningstider egnede til lokale resultater."
+
+#: admin/settings.php:215
+msgid "Phone"
+msgstr "Telefon"
+
+#: admin/settings.php:216
+msgid "Email"
+msgstr "E-mail"
+
+#: admin/settings.php:217
+msgid "CVR"
+msgstr "CVR"
+
+#: admin/settings.php:217
+msgid "Danish company registration number. Published as a VAT identifier."
+msgstr ""
+"Dansk virksomhedsregistreringsnummer. Offentliggøres som en "
+"momsidentifikator."
+
+#: admin/settings.php:218
+msgid "Street"
+msgstr "Gade"
+
+#: admin/settings.php:219
+msgid "Postal code"
+msgstr "Postnummer"
+
+#: admin/settings.php:220
+msgid "City"
+msgstr "By"
+
+#: admin/settings.php:221
+msgid "Country code"
+msgstr "Landekode"
+
+#: admin/settings.php:222
+msgid "Latitude"
+msgstr "Breddegrad"
+
+#: admin/settings.php:223
+msgid "Longitude"
+msgstr "Længdegrad"
+
+#: admin/settings.php:224
+msgid "Opening hours"
+msgstr "Åbningstider"
+
+#: admin/settings.php:224
+msgid "One rule per line, for example: Tue-Fri 10:00-18:00"
+msgstr "Én regel pr. linje, for eksempel: Tir-fre 10:00-18:00"
+
+#: admin/settings.php:225
+msgid "Price range"
+msgstr "Prisniveau"
+
+#: admin/settings.php:225
+msgid "For example $$ — leave empty if it does not apply."
+msgstr "For eksempel $$ – lad stå tomt, hvis det ikke gælder."
+
+#: admin/settings.php:226
+msgid "Social profiles"
+msgstr "Sociale profiler"
+
+#: admin/settings.php:226
+msgid ""
+"One URL per line. Published as sameAs so search engines can connect the "
+"profiles to this site."
+msgstr ""
+"Én URL pr. linje. Offentliggøres som sameAs, så søgemaskiner kan knytte "
+"profilerne til dette websted."
+
+#: admin/settings.php:230
+msgid "Titles and sharing"
+msgstr "Titler og deling"
+
+#: admin/settings.php:232
+msgid "Title separator"
+msgstr "Titelseparator"
+
+#: admin/settings.php:233
+msgid "Breadcrumb separator"
+msgstr "Brødkrummeseparator"
+
+#: admin/settings.php:234
+msgid "Site name in structured data"
+msgstr "Webstedets navn i strukturerede data"
+
+#: admin/settings.php:234
+msgid "Leave empty to use the WordPress site title."
+msgstr "Lad stå tomt for at bruge WordPress-webstedets titel."
+
+#: admin/settings.php:235
+msgid "Default title template"
+msgstr "Standard skabelon for titel"
+
+#: admin/settings.php:235
+#, php-format
+msgid ""
+"Variables: %%title%%, %%sitename%%, %%sep%%, %%page%%, %%excerpt%%, "
+"%%category%%, %%currentyear%%."
+msgstr ""
+"Variabler: %%title%%, %%sitename%%, %%sep%%, %%page%%, %%excerpt%%, "
+"%%category%%, %%currentyear%%."
+
+#: admin/settings.php:237
+msgid "Default share image URL"
+msgstr "Standard URL til delingsbillede"
+
+#: admin/settings.php:238
+msgid "X / Twitter handle"
+msgstr "X / Twitter-håndtag"
+
+#: admin/settings.php:241 admin/settings.php:521
+msgid "Webmaster verification"
+msgstr "Webmasterbekræftelse"
+
+#: admin/settings.php:244
+msgid ""
+"Codes and files for Google, Bing, Yandex, Meta, Pinterest and any other "
+"console now have their own screen:"
+msgstr ""
+"Koder og filer til Google, Bing, Yandex, Meta, Pinterest og andre konsoller "
+"har nu deres egen side:"
+
+#: admin/settings.php:246
+msgid "SEO → Verification"
+msgstr "SEO → Verificering"
+
+#: admin/settings.php:252
+msgid ""
+"A plain-text summary of the site at /llms.txt, for assistants that read "
+"rather than crawl. Off by default: a file at the root of your domain is a "
+"decision, not a default."
+msgstr ""
+"En tekstbaseret opsummering af webstedet på /llms.txt, til assistenter der "
+"læser i stedet for at crawle. Slået fra som standard: en fil i roden af dit "
+"domæne er et valg, ikke en standard."
+
+#: admin/settings.php:256
+msgid "Publish it at /llms.txt"
+msgstr "Udgiv det på /llms.txt"
+
+#: admin/settings.php:257
+msgid "Opening paragraph"
+msgstr "Indledende afsnit"
+
+#: admin/settings.php:257
+msgid "Falls back to the front page description."
+msgstr "Falder tilbage til forsidemets beskrivelse."
+
+#: admin/settings.php:259
+msgid "Include"
+msgstr "Inkluder"
+
+#: admin/settings.php:305
+msgid "Content types"
+msgstr "Indholdstyper"
+
+#: admin/settings.php:306
+msgid "Content archives"
+msgstr "Indholdsarkiver"
+
+#: admin/settings.php:307
+msgid "Taxonomies"
+msgstr "Taksonomier"
+
+#: admin/settings.php:308
+msgid "Everything else"
+msgstr "Alt andet"
+
+#: admin/settings.php:318
+msgid ""
+"Ticked means: keep out of search results. The list is built from this site, "
+"so the post types and taxonomies your theme and plugins created are all "
+"here."
+msgstr ""
+"Når dette er markeret: udelad fra søgeresultater. Listen er bygget fra dette"
+" websted, så de indholdstyper og taksonomier, som dit tema og dine plugins "
+"har oprettet, er alle med her."
+
+#: admin/settings.php:344
+msgid "Archives to switch off entirely"
+msgstr "Arkiver der skal slås helt fra"
+
+#: admin/settings.php:347
+msgid ""
+"Stronger than noindex: the archive stops existing and redirects to the front"
+" page. This is what Yoast calls \"disable\", and it is what all seven of our"
+" own sites had turned on for author and date archives."
+msgstr ""
+"Stærkere end noindex: arkivet ophører med at eksistere og omdirigerer til "
+"forsiden. Det er det, Yoast kalder \"disable\", og det var slået til på alle"
+" vores syv egne websteder for forfatter- og datoarkiver."
+
+#: admin/settings.php:351 includes/class-robots.php:77
+msgid "Author archives"
+msgstr "Forfatterarkiver"
+
+#: admin/settings.php:352 includes/class-robots.php:78
+msgid "Date archives"
+msgstr "Datoarkiver"
+
+#: admin/settings.php:353
+msgid "Post format archives"
+msgstr "Arkiver for indlægstype"
+
+#: admin/settings.php:354
+msgid "Attachment pages"
+msgstr "Vedhæftningssider"
+
+#: admin/settings.php:367
+msgid "Tell search engines at once (IndexNow)"
+msgstr "Giv søgemaskinerne besked med det samme (IndexNow)"
+
+#: admin/settings.php:370
+msgid ""
+"When a page is published or updated, send its address to IndexNow, which "
+"passes it on to Bing, Yandex, Seznam, Naver and the other engines that take "
+"part (Google does not). Off by default: it is a request to an outside "
+"service — see External Services in the readme. Only a public site in "
+"production sends anything."
+msgstr ""
+"Når en side udgives eller opdateres, sendes dens adresse til IndexNow, som "
+"giver den videre til Bing, Yandex, Seznam, Naver og de andre søgemaskiner, "
+"der er med (Google er ikke). Slået fra som standard: det er en forespørgsel "
+"til en ekstern tjeneste – se External Services i readme. Kun et offentligt "
+"websted i produktion sender noget."
+
+#: admin/settings.php:377
+msgid "Send new and updated pages to IndexNow"
+msgstr "Send nye og opdaterede sider til IndexNow"
+
+#: admin/settings.php:386
+#, php-format
+msgid "Last sent %1$s: %2$s — answer %3$s."
+msgstr "Senest sendt %1$s: %2$s – svar %3$s."
+
+#: admin/settings.php:517
+msgid "Saved. The tags and files are live now — run the check in the console."
+msgstr "Gemt. Tags og filer er nu aktive – kør tjekket i konsollen."
+
+#: admin/settings.php:524
+msgid ""
+"Prove to search engines and ad platforms that this site is yours. Paste "
+"either the code or the whole meta tag the console shows you — both work. The"
+" tags are printed in the head of every page."
+msgstr ""
+"Bevis over for søgemaskiner og annonceplatforme, at sitet er dit. Indsæt "
+"enten koden eller hele det meta-tag, konsollen viser dig – begge dele "
+"virker. Taggene skrives i head på alle sider."
+
+#: admin/settings.php:527
+msgid "Google Search Console"
+msgstr "Google Search Console"
+
+#: admin/settings.php:527
+msgid "HTML tag method: google-site-verification."
+msgstr "Metoden med HTML-tag: google-site-verification."
+
+#: admin/settings.php:528
+msgid "Google HTML file name"
+msgstr "Navn på Googles HTML-fil"
+
+#: admin/settings.php:528
+msgid ""
+"Optional, for the HTML file method — for example google1234abcd.html. The "
+"file is answered at the root of the site; nothing is uploaded."
+msgstr ""
+"Valgfrit, til metoden med HTML-fil – for eksempel google1234abcd.html. Filen"
+" besvares fra roden af sitet; der skal ikke uploades noget."
+
+#: admin/settings.php:529
+msgid "Google HTML file contents"
+msgstr "Indhold i Googles HTML-fil"
+
+#: admin/settings.php:529
+msgid ""
+"The one line inside the file Google gave you. Leave empty to use the "
+"standard line built from the file name."
+msgstr ""
+"Den ene linje i filen, du har fået af Google. Lad feltet stå tomt for at "
+"bruge standardlinjen, der dannes ud fra filnavnet."
+
+#: admin/settings.php:530
+msgid "Bing Webmaster Tools"
+msgstr "Bing Webmaster Tools"
+
+#: admin/settings.php:530
+msgid "Meta tag method: msvalidate.01."
+msgstr "Metoden med meta-tag: msvalidate.01."
+
+#: admin/settings.php:533
+msgid "BingSiteAuth.xml"
+msgstr "BingSiteAuth.xml"
+
+#: admin/settings.php:533
+msgid ""
+"Optional, for the XML file method. Paste the whole file or just the code "
+"inside <user>; it is answered at /BingSiteAuth.xml."
+msgstr ""
+"Valgfrit, til metoden med XML-fil. Indsæt hele filen eller kun koden inde i "
+"<user>; den besvares på /BingSiteAuth.xml."
+
+#: admin/settings.php:534
+msgid "Yandex Webmaster"
+msgstr "Yandex Webmaster"
+
+#: admin/settings.php:534
+msgid "Meta tag method: yandex-verification."
+msgstr "Metoden med meta-tag: yandex-verification."
+
+#: admin/settings.php:535
+msgid "Meta (Facebook) domain verification"
+msgstr "Domænebekræftelse hos Meta (Facebook)"
+
+#: admin/settings.php:535
+msgid ""
+"From Business Settings → Brand safety → Domains: facebook-domain-"
+"verification."
+msgstr ""
+"Fra Virksomhedsindstillinger → Brandsikkerhed → Domæner: facebook-domain-"
+"verification."
+
+#: admin/settings.php:536
+msgid "Pinterest"
+msgstr "Pinterest"
+
+#: admin/settings.php:536
+msgid "From Settings → Claimed accounts: p:domain_verify."
+msgstr "Fra Indstillinger → Konti, du har gjort krav på: p:domain_verify."
+
+#: admin/settings.php:549
+msgid "Any other console"
+msgstr "Enhver anden konsol"
+
+#: admin/settings.php:550
+msgid ""
+"For a service without its own field above — Ahrefs, Apple, Seznam, Naver, "
+"Baidu, an ad platform. Only the name and the code are kept from what you "
+"paste, so nothing here can run as script."
+msgstr ""
+"Til en tjeneste uden eget felt ovenfor – Ahrefs, Apple, Seznam, Naver, "
+"Baidu, en annonceplatform. Kun navn og kode gemmes fra det, du indsætter, så"
+" intet her kan køre som script."
+
+#: admin/settings.php:552
+msgid "Extra verification meta tags"
+msgstr "Ekstra verificerings-meta-tags"
+
+#: admin/settings.php:552
+msgid ""
+"One per line: paste the whole <meta name=\"…\" content=\"…\"> tag the "
+"console shows you, or \"name code\". Up to 20."
+msgstr ""
+"Én pr. linje: indsæt hele <meta name=\"…\" content=\"…\">-tagget fra "
+"konsollen, eller \"navn kode\". Op til 20."
+
+#: admin/settings.php:553
+msgid "Extra verification files"
+msgstr "Ekstra verificeringsfiler"
+
+#: admin/settings.php:553
+msgid ""
+"One per line: file-name.html | the one line inside the file. .html or .txt "
+"only; the file is answered at the root of the site, nothing is uploaded. Up "
+"to 10."
+msgstr ""
+"Én pr. linje: filnavn.html | den ene linje inde i filen. Kun .html eller "
+".txt; filen besvares fra roden af siden, intet uploades. Op til 10."
+
+#: admin/settings.php:566
+msgid "Answered right now:"
+msgstr "Besvares lige nu:"
+
+#: includes/class-ai.php:74
+msgid "The assistant is switched off, or no API key has been entered."
+msgstr ""
+"Assistenten er slået fra, eller der er ikke indtastet nogen API-nøgle."
+
+#: includes/class-ai.php:128 includes/class-ai.php:176
+#, php-format
+msgid "OpenAI answered with status %d."
+msgstr "OpenAI svarede med status %d."
+
+#: includes/class-ai.php:135
+msgid "The model returned an empty answer."
+msgstr "Modellen returnerede et tomt svar."
+
+#: includes/class-ai.php:140
+msgid "The model did not return valid JSON."
+msgstr "Modellen returnerede ikke gyldig JSON."
+
+#: includes/class-ai.php:154
+msgid "No API key has been entered."
+msgstr "Der er ikke indtastet nogen API-nøgle."
+
+#: includes/class-ai.php:174
+msgid "OpenAI rejected the key."
+msgstr "OpenAI afviste nøglen."
+
+#: includes/class-assistant.php:67
+msgid ""
+"Nothing identifies the publisher, so search engines see pages with no owner."
+" The site title is the safe first answer."
+msgstr ""
+"Intet identificerer udgiveren, så søgemaskiner ser sider uden ejer. "
+"Sidetitlen er det sikre første svar."
+
+#: includes/class-assistant.php:79
+msgid ""
+"The theme already has a site logo. Naming it in the Organization data is "
+"what puts a logo next to the site in search results."
+msgstr ""
+"Temaet har allerede et webstedslogo. At angive det i Organization-data er "
+"det, der viser et logo ved siden af webstedet i søgeresultater."
+
+#: includes/class-assistant.php:90
+msgid ""
+"The front page has no description of its own and the tagline is empty, so "
+"the snippet is whatever Google picks from the page."
+msgstr ""
+"Forsiden har ingen egen beskrivelse, og tagline er tom, så uddraget er det, "
+"Google vælger fra siden."
+
+#: includes/class-assistant.php:104
+msgid ""
+"One author writes everything here, so the author archive repeats the blog "
+"page word for word."
+msgstr ""
+"Én forfatter skriver alt her, så forfatterarkivet gentager blogsiden ord for"
+" ord."
+
+#: includes/class-assistant.php:114
+msgid ""
+"Date archives list the same posts again, ordered by month. They compete with"
+" the posts themselves."
+msgstr ""
+"Datoarkiver viser de samme indlæg igen, sorteret efter måned. De konkurrerer"
+" med indlæggene selv."
+
+#: includes/class-assistant.php:124
+msgid ""
+"The post-format archive is a theme detail, not a page anyone searches for."
+msgstr ""
+"Arkivet for indlægstype er en temadetalje, ikke en side, nogen søger efter."
+
+#: includes/class-assistant.php:142
+#, php-format
+msgid ""
+"“%s” holds building blocks for the page builder. Those URLs render without a"
+" theme and should not be indexed."
+msgstr ""
+"“%s” indeholder byggestenene til sidebyggeren. Disse URL'er vises uden et "
+"tema og bør ikke indekseres."
+
+#: includes/class-assistant.php:159
+#, php-format
+msgid ""
+"%d published page has no description of its own, so its snippet is "
+"guesswork."
+msgid_plural ""
+"%d published pages have no description of their own, so their snippets are "
+"guesswork."
+msgstr[0] ""
+"%d offentliggjort side har ingen egen beskrivelse, så dens uddrag er "
+"gætteri."
+msgstr[1] ""
+"%d offentliggjorte sider har ingen egen beskrivelse, så deres uddrag er "
+"gætteri."
+
+#: includes/class-assistant.php:304
+#, php-format
+msgid "Written from the text of “%s”, which had no description."
+msgstr "Skrevet ud fra teksten i “%s”, som ikke havde nogen beskrivelse."
+
+#: includes/class-breadcrumbs.php:54
+msgid "Home"
+msgstr "Hjem"
+
+#: includes/class-breadcrumbs.php:101
+#, php-format
+msgid "Search for “%s”"
+msgstr "Søg efter “%s”"
+
+#: includes/class-breadcrumbs.php:108
+msgid "Page not found"
+msgstr "Siden blev ikke fundet"
+
+#: includes/class-breadcrumbs.php:269
+msgid "Breadcrumb"
+msgstr "Brødkrumme"
+
+#: includes/class-meta-box.php:27
+#, php-format
+msgid ""
+"Replaces the browser title for this URL. Around 50–60 characters. Variables "
+"such as %%title%% and %%sitename%% work here."
+msgstr ""
+"Erstatter browsertitlen for denne URL. Omkring 50–60 tegn. Variabler som "
+"%%title%% og %%sitename%% virker her."
+
+#: includes/class-meta-box.php:32
+msgid ""
+"Used as the search snippet and for link previews. Around 120–155 characters."
+msgstr ""
+"Bruges som søgeresultat-udsnit og til linkforhåndsvisninger. Omkring 120–155"
+" tegn."
+
+#: includes/class-meta-box.php:36
+msgid "Focus keyphrase"
+msgstr "Fokusnøglesætning"
+
+#: includes/class-meta-box.php:37
+msgid ""
+"Kept for your own notes and imported from Yoast. The plugin does not grade "
+"your writing."
+msgstr ""
+"Gemmes til dine egne noter og importeres fra Yoast. Pluginet bedømmer ikke "
+"din tekst."
+
+#: includes/class-meta-box.php:42
+msgid "Only when this page duplicates another one. Leave empty otherwise."
+msgstr ""
+"Kun når denne side er en dublet af en anden. Lad feltet være tomt ellers."
+
+#: includes/class-meta-box.php:47
+msgid "Shown when the page is shared. Falls back to the SEO title."
+msgstr "Vises når siden deles. Falder tilbage til SEO-titlen."
+
+#: includes/class-meta-box.php:52
+msgid "Shown when the page is shared. Falls back to the meta description."
+msgstr "Vises når siden deles. Falder tilbage til metabeskrivelsen."
+
+#: includes/class-meta-box.php:56
+msgid "Social image URL"
+msgstr "URL til socialt billede"
+
+#: includes/class-meta-box.php:57
+msgid "Falls back to the featured image, then to the site-wide default."
+msgstr ""
+"Falder tilbage til det fremhævede billede og derefter til webstedets "
+"standard."
+
+#: includes/class-meta-box.php:86
+msgid "SEO — Lynbro"
+msgstr "SEO – Lynbro"
+
+#: includes/class-meta-box.php:165 includes/class-meta-box.php:257
+msgid "Search engines"
+msgstr "Søgemaskiner"
+
+#: includes/class-meta-box.php:167
+msgid "Keep this page out of search results (noindex)"
+msgstr "Hold denne side ude af søgeresultaterne (noindex)"
+
+#: includes/class-meta-box.php:169
+msgid "Do not follow links from this page (nofollow)"
+msgstr "Følg ikke links fra denne side (nofollow)"
+
+#: includes/class-meta-box.php:177
+msgid "Title as it will render:"
+msgstr "Titel som den vil blive vist:"
+
+#: includes/class-meta-box.php:259
+msgid "Keep this archive out of search results"
+msgstr "Hold dette arkiv ude af søgeresultaterne"
+
+#: includes/class-robots.php:79
+msgid "Search results"
+msgstr "Søgeresultater"
+
+#: includes/class-robots.php:80
+msgid "404 pages"
+msgstr "404-sider"
+
+#: includes/class-robots.php:81
+msgid "Page 2 and beyond of any archive"
+msgstr "Side 2 og derudover i ethvert arkiv"
+
+#: includes/class-settings.php:328
+msgid ""
+"That is not a Google verification file name. It looks like "
+"google1234abcd.html — the previous value was kept."
+msgstr ""
+"Det er ikke navnet på en bekræftelsesfil fra Google. Navnet ser ud som "
+"google1234abcd.html – den tidligere værdi er bevaret."
+
+#: includes/class-settings.php:345
+msgid ""
+"No user code was found in the BingSiteAuth.xml you pasted — the previous "
+"value was kept."
+msgstr ""
+"Der blev ikke fundet nogen brugerkode i den BingSiteAuth.xml, du indsatte – "
+"den tidligere værdi er bevaret."
+
+#: includes/class-vars.php:158
+#, php-format
+msgid "Page %d"
+msgstr "Side %d"
+
+#: includes/legacy-guard.php:140
+#, php-format
+msgid ""
+"This is the previous version of Lynbro SEO. Lynbro SEO Schema has replaced "
+"it and uses the same settings and the same per-page titles and descriptions."
+" Remove the folder %s with your host's file manager, FTP or SSH rather than "
+"with Delete here: its uninstall erases the shared settings. Lynbro SEO "
+"Schema keeps a backup and puts them back if that happens."
+msgstr ""
+"Dette er den tidligere version af Lynbro SEO. Lynbro SEO Schema har "
+"erstattet den og bruger de samme indstillinger og de samme titler og "
+"beskrivelser for hver side. Fjern mappen %s med din udbyders filhåndtering, "
+"FTP eller SSH i stedet for at bruge Slet her: dens afinstallation sletter de"
+" fælles indstillinger. Lynbro SEO Schema gemmer en sikkerhedskopi og lægger "
+"dem tilbage, hvis det sker."
+
+#: includes/legacy-guard.php:188
+#, php-format
+msgid ""
+"Your SEO settings were deleted by another plugin on %s and have been "
+"restored from the backup. Nothing for you to do."
+msgstr ""
+"Dine SEO-indstillinger blev slettet af et andet plugin den %s og er "
+"gendannet fra sikkerhedskopien. Du skal ikke gøre noget."
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr "Vores plugins"
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr "Billedoptimering"
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+"Konverter til WebP og AVIF, tilpas store billeder og lazy-load dem – alt på "
+"din egen server."
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr "AI Studio"
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no"
+" credits in between."
+msgstr ""
+"Skriv og illustrér indlæg med AI på din egen OpenAI-nøgle – til kostpris, "
+"uden mellemliggende credits."
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr "Analyser"
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+"Selvhostet, cookiefri analyse med funnels. Besøgsdata forlader aldrig din "
+"database."
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr "Tags"
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+"GA4, Tag Manager, Google Ads, Meta Pixel og mere uden kode – hvert tag "
+"venter på samtykke."
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr "Formularer"
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+"Formularer med gratis og ubegrænset gemte indsendelser, server-side betinget"
+" logik og signerede webhooks."
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr "Verificér"
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a"
+" one-time code by e-mail or SMS."
+msgstr ""
+"Fang fejlindtastede e-maildomæner og forkerte telefonnumre, og bekræft dem "
+"med en engangskode via e-mail eller SMS."
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr "Cache"
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+"Pålidelig tømning af nginx FastCGI-cache og Redis objekt-cache, hvor hver "
+"tømning verificeres mod selve cachen."
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr "Booking"
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+"Aftalebooking til én virksomhed på din egen server: ydelser, medarbejdere, "
+"tidsplaner, påmindelser og flytning fra Amelia med ét klik."
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr "Oversæt"
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+"Kør dit site på flere sprog med maskinoversættelse på din egen OpenAI-nøgle "
+"– intet målt, intet solgt pr. ord."
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr "Kontaktknapper"
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+"WhatsApp, Messenger, telefon og livechat i én hurtig knap – chatscripts "
+"indlæses kun, når en besøgende beder om det."
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr "Skjold"
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes"
+" and the hardening switches every site needs."
+msgstr ""
+"Sikkerheds-headere, HTTPS med HSTS, en lille firewall mod injektionsforsøg "
+"og de hærdningsindstillinger, alle sites har brug for."
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr "Anti-Spam"
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+"Spamkontrol der kører på din egen server. Ingen konto, intet abonnement, "
+"hver blokering forklares – og en tilbageholdt besked går aldrig tabt."
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr "Loginbeskyttelse"
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with"
+" three ways back in."
+msgstr ""
+"Flyt wp-login.php, begræns mislykkede logins og tilføj app-baseret to-faktor"
+" – med tre måder at komme ind igen."
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr "Cookie-samtykke"
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject"
+" button and 35 languages."
+msgstr ""
+"Et GDPR- og ePrivacy-banner med Consent Mode v2, en lige så fremtrædende "
+"Afvis-knap og 35 sprog."
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr "Aktivitetslog"
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+"Hvem gjorde hvad, hvornår og hvorfra – gemt på din egen server, søgbart, "
+"eksportérbart og slettet efter din tidsplan."
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr "Databeholdning"
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a"
+" schedule — with a dry run before every deletion."
+msgstr ""
+"Find hvor persondata faktisk ligger i din database, og slet det efter en "
+"tidsplan – med prøvekørsel før hver sletning."
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr "Tilgængelighed"
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+"Scan alle sider for WCAG 2.2 AA og ret det, der kan rettes sikkert. Ingen "
+"overlay, ingen sideloft."
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr "Webstedstjek"
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+"Et gratis webstedstjek for dine besøgende: HTTPS, headere, cookies før "
+"samtykke, tilgængelighed, SPF/DKIM/DMARC – rapport på skærmen."
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+"Letvægts-SEO med gratis LocalBusiness-schema, sitemaps og sociale kort. "
+"Intet sender data hjem."
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr "SMTP-mailer"
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+"WordPress-e-mails via din egen SMTP-server – med e-mail-log, gensend, "
+"backupforbindelse og fejlalarmer."
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr "Nyhedsbrev"
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the"
+" last edit and approval by typing the exact recipient count."
+msgstr ""
+"Selvhostede nyhedsbreve med sikker udsendelse: samtykkeregistrering, en test"
+" efter den seneste redigering og godkendelse ved at indtaste det præcise "
+"antal modtagere."
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr "Socialt feed"
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr "Et Instagram-feed på dit site uden en Meta-token gemt i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr "Anmeldelses-cache"
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr "Vis dine Google-anmeldelser uden at lægge en API-nøgle i WordPress."
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr "Links"
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+"Find døde links og håndter viderestillinger på din egen server, med årsagen "
+"til hver afgørelse."
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr "Danadresse Autofuldførelse"
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+"Dansk adresse-autofuldførelse og validering til WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable og EDD."
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr "Soge Lookup"
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+"Slå danske køretøjer (DMR) og virksomheder (CVR) op via nummerplade, "
+"stelnummer eller CVR-nummer."
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr "CVR Checkout"
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES)"
+" validation and an EAN/GLN field."
+msgstr ""
+"Dansk B2B-checkout til WooCommerce: CVR-virksomhedsautoudfyldning, CVR/EU-"
+"moms (VIES) validering og et EAN/GLN-felt."
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr "Dansk Forsendelse"
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+"Gratis valg af afhentningssted for PostNord og GLS Danmark ved WooCommerce-"
+"checkout samt rene forsendelsesmetoder."
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr "API-godkendelse"
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+"JSON Web Tokens til REST API, som du faktisk kan tilbagekalde, med scopes og"
+" log over afvisninger."
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr "Utilstrækkelige rettigheder."
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr "Lynbro-plugins"
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no"
+" credits, your data stays on your site."
+msgstr ""
+"Generøse WordPress-plugins med fokus på privatliv – udviklet i Danmark. "
+"Gratis kerner, ingen kreditter, dine data bliver på dit site."
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr "Flere fra Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+"Resten af pakken. Det, der allerede er på dette websted, er markeret; intet "
+"installeres uden din anmodning."
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr "Aktiv"
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr "Installeret"
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr "På WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr "Kommer snart"
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr "Aktivér"
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr "Installer nu"
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr "Se på WordPress.org"
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr "Læs mere"
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr "Om Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+"Lynbro udvikler ægte gratis WordPress-plugins med fokus på privatliv og "
+"generøse gratis kerner – ingen kreditter, ingen betalingsmure for det "
+"vigtigste, dine data på dit eget site. Lavet i Danmark."
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr "Besøg Lynbro"
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr "Foreslå en funktion eller rapportér en fejl"
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+"Feedback åbner vores offentlige roadmap på plugins.lynbro.dk i en ny fane – "
+"intet sendes fra dit site."
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on"
+" this site)."
+msgstr ""
+"Delte Lynbro-komponenter v%1$s, leveret af %2$s (nyeste af %3$d versioner på"
+" dette websted)."
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr "Gør %s sit arbejde?"
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+"Du har brugt det i et par uger nu. Hvis det virker for dig, hjælper en kort "
+"anmeldelse på WordPress.org andre med at finde det – ærlige anmeldelser er "
+"velkomne, også de kritiske."
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+"Du har brugt det i et par uger nu. Fortæl os på vores offentlige roadmap, om"
+" det virker for dig – eller om noget mangler. Det er sådan, vi beslutter, "
+"hvad vi bygger næste gang."
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr "Skriv en anmeldelse"
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr "(åbner i en ny fane)"
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr "Giv feedback"
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr "Måske senere"
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr "Spørg ikke igen"
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr "Virker noget ikke? Få hjælp"
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr "WooCommerce er aktivt"
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr "et formular-plugin er aktivt"
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr "webstedet er sat op til Danmark"
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr "kommentarer er åbne"
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr "sporingstags er aktive"
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr "besøgende kan oprette konti"
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr "Foreslået, fordi %l."
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr "Forslag til dette websted"
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr "Skjul forslag"
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+"Andre Lynbro-plugins, der passer til det, webstedet bruger. Intet "
+"installeres, medmindre du klikker."
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr "Alle Lynbro-plugins"
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent"
+" anywhere."
+msgstr ""
+"Udvalgt ud fra det, webstedet allerede bruger – læst her på webstedet, intet"
+" sendes nogen steder hen."
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr "Værktøjer"
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+"Eksportér dette plugins indstillinger som en JSON-sikkerhedskopi, eller "
+"nulstil dem til standardindstillinger. 100% lokalt – intet forlader dit "
+"site."
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr "Eksportér indstillinger (JSON)"
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr "Nulstil alle indstillinger til standardværdier?"
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr "Nulstil til standardindstillinger"
+
+#. Plugin Name of the plugin
+#: lynbro-seo-schema.php
+msgid "Lynbro SEO Schema"
+msgstr "Lynbro SEO Schema"
+
+#. Plugin URI of the plugin
+#: lynbro-seo-schema.php
+msgid "https://plugins.lynbro.dk/lynbro-seo-schema"
+msgstr "https://plugins.lynbro.dk/lynbro-seo-schema"
+
+#. Description of the plugin
+#: lynbro-seo-schema.php
+msgid ""
+"Titles, meta descriptions, OpenGraph, canonical URLs, breadcrumbs, indexing "
+"rules, sitemap and a full schema.org graph — plus webmaster verification, a "
+"one-click import from Yoast SEO and an optional llms.txt. Everything free, "
+"nothing gated."
+msgstr ""
+"Titler, metabeskrivelser, OpenGraph, kanoniske URL'er, brødkrummer, "
+"indekseringsregler, sitemap og en fuld schema.org-graf – plus "
+"webmasterbekræftelse, en import med ét klik fra Yoast SEO og en valgfri "
+"llms.txt. Alt er gratis, intet er låst bag betaling."
+
+#. Author of the plugin
+#: lynbro-seo-schema.php
+msgid "LynBro ApS"
+msgstr "LynBro ApS"
+
+#. Author URI of the plugin
+#: lynbro-seo-schema.php
+msgid "https://lynbro.dk"
+msgstr "https://lynbro.dk"
+
+msgid "Company website"
+msgstr "Virksomhedens websted"
+
+msgid ""
+"Leave empty when this site is the company site. On a site that belongs to a "
+"larger company site (a subsite, a product site), give the company address: "
+"the schema then names that one company instead of a new one."
+msgstr ""
+"Lad feltet stå tomt, hvis dette er virksomhedens websted. På et websted, der"
+" hører til en større virksomhed (et undersite eller et produktsite), skal du"
+" angive virksomhedens adresse: Så angiver schemaet virksomheden i stedet for"
+" at oprette en ny."
+
+msgid "llms-full.txt"
+msgstr "llms-full.txt"
+
+msgid "Also publish the text of these pages at /llms-full.txt"
+msgstr "Offentliggør også teksten fra disse sider på /llms-full.txt"
+
+msgid "Yoast SEO is also active"
+msgstr "Yoast SEO er også aktivt"
+
+msgid ""
+"Lynbro SEO stays silent while Yoast SEO is active. On a network where Yoast "
+"is active for every site, choose here which one leads on this site: with the"
+" box ticked, Lynbro writes the title, meta tags, schema and sitemap here, "
+"and Yoast prints nothing on this site's pages. Yoast's data and its other "
+"sites are untouched; untick to give the site back to Yoast. Import Yoast's "
+"data first (Import tab)."
+msgstr ""
+"Lynbro SEO forbliver inaktivt, mens Yoast SEO er aktivt. Hvis Yoast er "
+"aktivt for alle websteder i et netværk, kan du vælge her, hvilken løsning "
+"der skal styre dette websted: Når feltet er markeret, skriver Lynbro sidens "
+"titel, metatags, schema og sitemap, og Yoast viser intet på webstedets "
+"sider. Yoasts data og øvrige websteder påvirkes ikke. Fjern markeringen for "
+"at lade Yoast styre webstedet igen. Importér først Yoasts data (fanen "
+"Importér)."
+
+msgid "Lynbro SEO leads on this site"
+msgstr "Lynbro SEO styrer dette websted"
+
+msgid ""
+"This part uses an AI provider you connect yourself under Settings → "
+"Connectors (WordPress 7.0 or newer), and it is off until you switch it on "
+"below. The plugin stores no AI key, and nothing is sent to Lynbro."
+msgstr ""
+"Denne funktion bruger en AI-udbyder, som du selv tilslutter under "
+"Indstillinger → Connectors (WordPress 7.0 eller nyere). Den er slået fra, "
+"indtil du slår den til nedenfor. Pluginet gemmer ingen AI-nøgle, og der "
+"sendes ikke noget til Lynbro."
+
+msgid ""
+"%1$d page has no description. Writing them costs %2$d request to your "
+"connected AI provider, billed to your own account."
+msgid_plural ""
+"%1$d pages have no description. Writing them costs %2$d request to your "
+"connected AI provider, billed to your own account."
+msgstr[0] ""
+"%1$d side mangler en beskrivelse. Det koster %2$d forespørgsel hos din "
+"tilsluttede AI-udbyder at skrive den, og beløbet trækkes fra din egen konto."
+msgstr[1] ""
+"%1$d sider mangler en beskrivelse. Det koster %2$d forespørgsler hos din "
+"tilsluttede AI-udbyder at skrive dem, og beløbet trækkes fra din egen konto."
+
+msgid ""
+"Writing descriptions needs WordPress 7.0 or newer, which lets you connect an"
+" AI provider under Settings → Connectors. Everything else in the plugin "
+"works without it."
+msgstr ""
+"At skrive beskrivelser kræver WordPress 7.0 eller nyere, hvor du kan "
+"tilslutte en AI-udbyder under Indstillinger → Connectors. Alt andet i "
+"pluginet fungerer uden."
+
+msgid "AI is switched off on this site."
+msgstr "AI er slået fra på dette websted."
+
+msgid "An AI provider that can write text is connected."
+msgstr "Der er tilsluttet en AI-udbyder, der kan skrive tekst."
+
+msgid "No AI provider is connected yet."
+msgstr "Der er endnu ikke tilsluttet nogen AI-udbyder."
+
+msgid "Open Settings → Connectors"
+msgstr "Åbn Indstillinger → Connectors"
+
+msgid "AI assistant"
+msgstr "AI-assistent"
+
+msgid ""
+"Let the assistant write descriptions with the AI provider connected under "
+"Settings → Connectors"
+msgstr ""
+"Lad assistenten skrive beskrivelser med den AI-udbyder, der er tilsluttet "
+"under Indstillinger → Connectors"
+
+msgid "Save"
+msgstr "Gem"
+
+msgid "Check connection"
+msgstr "Kontrollér forbindelsen"
+
+msgid "The assistant is switched off."
+msgstr "Assistenten er slået fra."
+
+msgid ""
+"The assistant needs WordPress 7.0 or newer, which lets you connect an AI "
+"provider under Settings → Connectors. Everything else in the plugin works "
+"without it."
+msgstr ""
+"Assistenten kræver WordPress 7.0 eller nyere, hvor du kan tilslutte en AI-"
+"udbyder under Indstillinger → Connectors. Alt andet i pluginet fungerer "
+"uden."
+
+msgid ""
+"No AI provider that can write text is connected yet. Open Settings → "
+"Connectors, connect one (for example OpenAI, Google or Anthropic) and try "
+"again."
+msgstr ""
+"Der er endnu ikke tilsluttet nogen AI-udbyder, der kan skrive tekst. Åbn "
+"Indstillinger → Connectors, tilslut en (f.eks. OpenAI, Google eller "
+"Anthropic), og prøv igen."
+
+#~ msgid "Import from Yoast SEO"
+#~ msgstr "Importer fra Yoast SEO"
+
+#~ msgid ""
+#~ "No Yoast SEO data was found on this site, so there is nothing to import."
+#~ msgstr ""
+#~ "Der blev ikke fundet Yoast SEO-data på dette websted, så der er ikke noget "
+#~ "at importere."

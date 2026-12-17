@@ -1,0 +1,22 @@
+<wpml-config>
+	<!--
+		Lets WPML and Polylang translate the texts of Lynbro SEO Schema's settings per language
+		(WPML: String Translation; Polylang: Languages → Translations). Both read this file.
+	-->
+	<admin-texts>
+		<key name="lynbro_seo_settings">
+			<key name="site_name" />
+			<key name="site_title_tpl" />
+			<key name="site_desc" />
+			<key name="templates">
+				<key name="*">
+					<key name="title" />
+					<key name="desc" />
+				</key>
+			</key>
+			<key name="org_name" />
+			<key name="org_alt_name" />
+			<key name="llms_intro" />
+		</key>
+	</admin-texts>
+</wpml-config>

@@ -1,0 +1,1804 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the lynbro-seo-schema 1.7.0 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: lynbro-seo-schema 1.7.0\n"
+"Report-Msgid-Bugs-To: https://soge.dk\n"
+"POT-Creation-Date: 2026-12-14 10:30+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: admin/assistant.php:34 admin/menu.php:26
+msgid "SEO assistant"
+msgstr ""
+
+#: admin/assistant.php:40
+msgid ""
+"The assistant proposes, you decide. Every proposal says why it is being "
+"made, and everything you accept can be undone."
+msgstr ""
+
+#: admin/assistant.php:44
+msgid "Look at this site"
+msgstr ""
+
+#: admin/assistant.php:46
+msgid "Undo everything the assistant did"
+msgstr ""
+
+#: admin/assistant.php:54
+msgid "Descriptions written for you"
+msgstr ""
+
+#: admin/assistant.php:61
+msgid ""
+"This part uses an AI provider you connect yourself under Settings → "
+"Connectors (WordPress 7.0 or newer), and it is off until you switch it on "
+"below. The plugin stores no AI key, and nothing is sent to Lynbro."
+msgstr ""
+
+#: admin/assistant.php:66
+msgid "Every published page already has a description. Nothing to write."
+msgstr ""
+
+#: admin/assistant.php:75
+#, php-format
+msgid ""
+"%1$d page has no description. Writing them costs %2$d request to your "
+"connected AI provider, billed to your own account."
+msgid_plural ""
+"%1$d pages have no description. Writing them costs %2$d request to your "
+"connected AI provider, billed to your own account."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/assistant.php:85
+msgid "Write drafts for these pages"
+msgstr ""
+
+#: admin/assistant.php:88
+msgid "Connection"
+msgstr ""
+
+#: admin/assistant.php:92
+msgid ""
+"Writing descriptions needs WordPress 7.0 or newer, which lets you connect an "
+"AI provider under Settings → Connectors. Everything else in the plugin works "
+"without it."
+msgstr ""
+
+#: admin/assistant.php:95 includes/class-ai.php:119 includes/class-ai.php:166
+msgid "AI is switched off on this site."
+msgstr ""
+
+#: admin/assistant.php:97 admin/assistant.php:314
+msgid "An AI provider that can write text is connected."
+msgstr ""
+
+#: admin/assistant.php:101
+msgid "No AI provider is connected yet."
+msgstr ""
+
+#: admin/assistant.php:103
+msgid "Open Settings → Connectors"
+msgstr ""
+
+#: admin/assistant.php:111
+msgid "AI assistant"
+msgstr ""
+
+#: admin/assistant.php:111
+msgid ""
+"Let the assistant write descriptions with the AI provider connected under "
+"Settings → Connectors"
+msgstr ""
+
+#: admin/assistant.php:113
+msgid "Save"
+msgstr ""
+
+#: admin/assistant.php:117
+msgid "Check connection"
+msgstr ""
+
+#: admin/assistant.php:135
+msgid "Proposals"
+msgstr ""
+
+#: admin/assistant.php:139
+msgid "Change"
+msgstr ""
+
+#: admin/assistant.php:140
+msgid "Why"
+msgstr ""
+
+#: admin/assistant.php:141 admin/import.php:113 admin/import.php:214
+msgid "Now"
+msgstr ""
+
+#: admin/assistant.php:162
+msgid "not set"
+msgstr ""
+
+#: admin/assistant.php:168
+msgid "Apply the ticked proposals"
+msgstr ""
+
+#: admin/assistant.php:185
+#, php-format
+msgid "Keep out of search results: %s"
+msgstr ""
+
+#: admin/assistant.php:192
+#, php-format
+msgid "Set %1$s to “%2$s”"
+msgstr ""
+
+#: admin/assistant.php:200
+#, php-format
+msgid "Describe “%1$s” as: %2$s"
+msgstr ""
+
+#: admin/assistant.php:245
+msgid "You do not have permission to use the SEO assistant."
+msgstr ""
+
+#: admin/assistant.php:258
+msgid "Here is what the site looks like from a search engine's side."
+msgstr ""
+
+#: admin/assistant.php:259
+msgid "Nothing to propose — the settings that matter are already filled in."
+msgstr ""
+
+#: admin/assistant.php:275
+#, php-format
+msgid "%d description drafted. Nothing has been saved yet."
+msgid_plural "%d descriptions drafted. Nothing has been saved yet."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/assistant.php:290
+#, php-format
+msgid "%d change applied. You can undo it from this screen."
+msgid_plural "%d changes applied. You can undo them from this screen."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/assistant.php:302
+#, php-format
+msgid "%d change undone."
+msgid_plural "%d changes undone."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/assistant.php:318 admin/import.php:402 admin/import.php:431
+msgid "Unknown step."
+msgstr ""
+
+#: admin/import.php:30
+msgid "Import SEO data"
+msgstr ""
+
+#: admin/import.php:42
+msgid ""
+"No data from Yoast SEO, Rank Math, All in One SEO, SEOPress or The SEO "
+"Framework was found on this site, so there is nothing to import."
+msgstr ""
+
+#: admin/import.php:49
+msgid "From Yoast SEO"
+msgstr ""
+
+#: admin/import.php:51
+msgid "1. What is there"
+msgstr ""
+
+#: admin/import.php:55
+msgid "Posts and pages with their own SEO data"
+msgstr ""
+
+#: admin/import.php:60
+msgid "Meta rows in total"
+msgstr ""
+
+#: admin/import.php:72
+msgid "Terms with their own SEO data"
+msgstr ""
+
+#: admin/import.php:77
+msgid "Site settings (titles, indexing, social)"
+msgstr ""
+
+#: admin/import.php:78
+msgid "found"
+msgstr ""
+
+#: admin/import.php:78
+msgid "none"
+msgstr ""
+
+#: admin/import.php:82
+msgid "2. Backup"
+msgstr ""
+
+#: admin/import.php:89
+#, php-format
+msgid "Snapshot taken %1$s, %2$s KB — checked and readable."
+msgstr ""
+
+#: admin/import.php:98
+msgid ""
+"No snapshot yet. The import takes one automatically, but taking it yourself "
+"first means you can check it before anything changes."
+msgstr ""
+
+#: admin/import.php:101
+msgid "Take a snapshot"
+msgstr ""
+
+#: admin/import.php:103
+msgid "3. Dry run"
+msgstr ""
+
+#: admin/import.php:106
+msgid ""
+"Reads everything, writes nothing, and shows the first five rows as \"before "
+"→ after\"."
+msgstr ""
+
+#: admin/import.php:108 admin/import.php:231
+msgid "Show me what would change"
+msgstr ""
+
+#: admin/import.php:113 admin/import.php:214
+msgid "Page"
+msgstr ""
+
+#: admin/import.php:113 admin/import.php:214
+msgid "Field"
+msgstr ""
+
+#: admin/import.php:113 admin/import.php:214
+msgid "After import"
+msgstr ""
+
+#: admin/import.php:122 admin/import.php:223
+msgid "(kept as it is)"
+msgstr ""
+
+#: admin/import.php:129
+msgid "4. Pilot"
+msgstr ""
+
+#: admin/import.php:132
+msgid ""
+"Imports two posts for real, so you can open them and check the result before "
+"the rest follows."
+msgstr ""
+
+#: admin/import.php:134 admin/import.php:232
+msgid "Import two posts"
+msgstr ""
+
+#: admin/import.php:136
+msgid "5. Import everything"
+msgstr ""
+
+#: admin/import.php:139
+msgid ""
+"Runs in batches and can be repeated safely: anything already imported is "
+"left alone, and anything you typed yourself is never overwritten."
+msgstr ""
+
+#: admin/import.php:141 admin/import.php:233
+msgid "Import all of it"
+msgstr ""
+
+#: admin/import.php:143
+msgid "6. Check afterwards"
+msgstr ""
+
+#: admin/import.php:144
+msgid "Count both sides"
+msgstr ""
+
+#: admin/import.php:146
+msgid "Undo"
+msgstr ""
+
+#: admin/import.php:153
+#, php-format
+msgid "Last run %1$s changed %2$s posts. Undo puts every one of them back."
+msgstr ""
+
+#: admin/import.php:160
+msgid "Undo the import"
+msgstr ""
+
+#: admin/import.php:164
+msgid ""
+"Yoast's own data is never modified or deleted by any of this. If you change "
+"your mind, its rows are exactly where they were."
+msgstr ""
+
+#: admin/import.php:186
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#: admin/import.php:196
+#, php-format
+msgid ""
+"%1$s and %2$s have their own titles, descriptions or indexing rules there."
+msgstr ""
+
+#: admin/import.php:199
+#, php-format
+msgid "%s post or page"
+msgid_plural "%s posts and pages"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/import.php:204
+#, php-format
+msgid "%s category or tag"
+msgid_plural "%s categories or tags"
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/import.php:241
+#, php-format
+msgid "Last run %1$s changed %2$s post."
+msgid_plural "Last run %1$s changed %2$s posts."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/import.php:251
+msgid "Undo these imports"
+msgstr ""
+
+#: admin/import.php:255
+msgid ""
+"The other plugin's own data is never modified or deleted. Values you typed "
+"in this plugin's boxes are never overwritten."
+msgstr ""
+
+#: admin/import.php:267 includes/class-meta-box.php:26
+#: includes/class-meta-box.php:247
+msgid "SEO title"
+msgstr ""
+
+#: admin/import.php:268 includes/class-meta-box.php:31
+#: includes/class-meta-box.php:252
+msgid "Meta description"
+msgstr ""
+
+#: admin/import.php:269
+msgid "Focus keyword"
+msgstr ""
+
+#: admin/import.php:270 includes/class-meta-box.php:41
+msgid "Canonical URL"
+msgstr ""
+
+#: admin/import.php:271 includes/class-meta-box.php:46
+msgid "Social title"
+msgstr ""
+
+#: admin/import.php:272 includes/class-meta-box.php:51
+msgid "Social description"
+msgstr ""
+
+#: admin/import.php:273
+msgid "Social image"
+msgstr ""
+
+#: admin/import.php:274
+msgid "Hide from search engines (noindex)"
+msgstr ""
+
+#: admin/import.php:275
+msgid "Do not follow links (nofollow)"
+msgstr ""
+
+#: admin/import.php:276
+msgid "Index even if the rules say no"
+msgstr ""
+
+#: admin/import.php:282
+msgid "Primary term"
+msgstr ""
+
+#: admin/import.php:327
+msgid "You do not have permission to import SEO data."
+msgstr ""
+
+#: admin/import.php:345
+msgid "The snapshot could not be written. Nothing else was done."
+msgstr ""
+
+#: admin/import.php:350
+msgid "Snapshot taken and checked."
+msgstr ""
+
+#: admin/import.php:351
+msgid "Size, KB"
+msgstr ""
+
+#: admin/import.php:357 admin/import.php:443
+msgid "Dry run finished. Nothing was written."
+msgstr ""
+
+#: admin/import.php:367 admin/import.php:444
+msgid "Two posts imported. Open them and check before running the rest."
+msgstr ""
+
+#: admin/import.php:372 admin/import.php:445
+msgid "Import finished."
+msgstr ""
+
+#: admin/import.php:379
+msgid "Counted from the database, both sides."
+msgstr ""
+
+#: admin/import.php:381
+msgid "Yoast titles"
+msgstr ""
+
+#: admin/import.php:382
+msgid "Lynbro titles"
+msgstr ""
+
+#: admin/import.php:383
+msgid "Yoast descriptions"
+msgstr ""
+
+#: admin/import.php:384
+msgid "Lynbro descriptions"
+msgstr ""
+
+#: admin/import.php:393 admin/import.php:422
+msgid "Import undone."
+msgstr ""
+
+#: admin/import.php:395 admin/import.php:424
+msgid "Values removed"
+msgstr ""
+
+#: admin/import.php:396 admin/import.php:425
+msgid "Values restored"
+msgstr ""
+
+#: admin/import.php:458
+msgid "Posts looked at"
+msgstr ""
+
+#: admin/import.php:459
+msgid "Posts changed"
+msgstr ""
+
+#: admin/import.php:460
+msgid "Values written"
+msgstr ""
+
+#: admin/import.php:461
+msgid "Left as they were"
+msgstr ""
+
+#: admin/import.php:462
+msgid "Terms changed"
+msgstr ""
+
+#: admin/import.php:463 admin/import.php:466
+msgid "Settings imported"
+msgstr ""
+
+#: admin/menu.php:21 admin/settings.php:85
+#: includes/lynbro-core/lynbro-core.php:539
+msgid "SEO"
+msgstr ""
+
+#: admin/menu.php:22 admin/settings.php:184
+msgid "SEO settings"
+msgstr ""
+
+#: admin/menu.php:23 admin/menu.php:54 admin/settings.php:530
+msgid "Verification"
+msgstr ""
+
+#: admin/menu.php:24 admin/settings.php:315
+msgid "SEO indexing"
+msgstr ""
+
+#: admin/menu.php:25
+msgid "SEO import"
+msgstr ""
+
+#: admin/menu.php:52
+msgid "Overview"
+msgstr ""
+
+#: admin/menu.php:53
+msgid "Settings"
+msgstr ""
+
+#: admin/menu.php:55
+msgid "Indexing"
+msgstr ""
+
+#: admin/menu.php:56
+msgid "Import"
+msgstr ""
+
+#: admin/menu.php:57
+msgid "Assistant"
+msgstr ""
+
+#: admin/menu.php:79
+msgid "You do not have permission to manage SEO settings."
+msgstr ""
+
+#: admin/menu.php:97
+#, php-format
+msgid ""
+"%s is active, so Lynbro SEO is not writing anything to the front end. That "
+"is deliberate: two SEO plugins in one page produce duplicate tags. Import "
+"your settings first, check them, then deactivate the other plugin."
+msgstr ""
+
+#: admin/menu.php:107
+msgid ""
+"Lynbro SEO is handling titles, meta tags, breadcrumbs, schema and the "
+"sitemap on this site."
+msgstr ""
+
+#: admin/settings.php:97
+#, php-format
+msgid "Yoast SEO data found on this site: %d row."
+msgid_plural "Yoast SEO data found on this site: %d rows."
+msgstr[0] ""
+msgstr[1] ""
+
+#: admin/settings.php:102
+msgid "Import it"
+msgstr ""
+
+#: admin/settings.php:108
+msgid "Publisher named"
+msgstr ""
+
+#: admin/settings.php:110
+msgid "Without it, search engines see pages with no owner."
+msgstr ""
+
+#: admin/settings.php:113
+msgid "Logo set"
+msgstr ""
+
+#: admin/settings.php:115
+msgid "The logo is what appears beside the site in results."
+msgstr ""
+
+#: admin/settings.php:118 admin/settings.php:237
+msgid "Front page description"
+msgstr ""
+
+#: admin/settings.php:120
+msgid "Otherwise the snippet is whatever Google picks."
+msgstr ""
+
+#: admin/settings.php:123
+msgid "Share image"
+msgstr ""
+
+#: admin/settings.php:125
+msgid "Used when a page without a featured image is shared."
+msgstr ""
+
+#: admin/settings.php:128
+msgid "Indexing rules set"
+msgstr ""
+
+#: admin/settings.php:130
+msgid "Author and date archives usually duplicate the blog."
+msgstr ""
+
+#: admin/settings.php:134
+msgid "Status"
+msgstr ""
+
+#: admin/settings.php:146
+msgid "What this site publishes"
+msgstr ""
+
+#: admin/settings.php:151
+msgid "sitemap.xml"
+msgstr ""
+
+#: admin/settings.php:156
+msgid "robots.txt"
+msgstr ""
+
+#: admin/settings.php:162 admin/settings.php:250 admin/settings.php:257
+msgid "llms.txt"
+msgstr ""
+
+#: admin/settings.php:192
+msgid "Who publishes this site"
+msgstr ""
+
+#: admin/settings.php:197
+msgid "This site belongs to"
+msgstr ""
+
+#: admin/settings.php:199
+msgid "An organisation"
+msgstr ""
+
+#: admin/settings.php:200
+msgid "A person"
+msgstr ""
+
+#: admin/settings.php:203
+msgid "Decides whether the schema graph describes an Organization or a Person."
+msgstr ""
+
+#: admin/settings.php:205
+msgid "Name"
+msgstr ""
+
+#: admin/settings.php:205
+msgid "Falls back to the site title when empty."
+msgstr ""
+
+#: admin/settings.php:206
+msgid "Also known as"
+msgstr ""
+
+#: admin/settings.php:206
+msgid "A second name the business trades under. Published as alternateName."
+msgstr ""
+
+#: admin/settings.php:207
+msgid "Company website"
+msgstr ""
+
+#: admin/settings.php:207
+msgid ""
+"Leave empty when this site is the company site. On a site that belongs to a "
+"larger company site (a subsite, a product site), give the company address: "
+"the schema then names that one company instead of a new one."
+msgstr ""
+
+#: admin/settings.php:208
+msgid "Logo URL"
+msgstr ""
+
+#: admin/settings.php:208
+msgid "Square or wide, at least 112px on the shorter side."
+msgstr ""
+
+#: admin/settings.php:210
+msgid "Not a physical business"
+msgstr ""
+
+#: admin/settings.php:214
+msgid "Local business type"
+msgstr ""
+
+#: admin/settings.php:214
+msgid ""
+"Adds the local-business type alongside Organization, which is what makes "
+"address and opening hours eligible for local results."
+msgstr ""
+
+#: admin/settings.php:216
+msgid "Phone"
+msgstr ""
+
+#: admin/settings.php:217
+msgid "Email"
+msgstr ""
+
+#: admin/settings.php:218
+msgid "CVR"
+msgstr ""
+
+#: admin/settings.php:218
+msgid "Danish company registration number. Published as a VAT identifier."
+msgstr ""
+
+#: admin/settings.php:219
+msgid "Street"
+msgstr ""
+
+#: admin/settings.php:220
+msgid "Postal code"
+msgstr ""
+
+#: admin/settings.php:221
+msgid "City"
+msgstr ""
+
+#: admin/settings.php:222
+msgid "Country code"
+msgstr ""
+
+#: admin/settings.php:223
+msgid "Latitude"
+msgstr ""
+
+#: admin/settings.php:224
+msgid "Longitude"
+msgstr ""
+
+#: admin/settings.php:225
+msgid "Opening hours"
+msgstr ""
+
+#: admin/settings.php:225
+msgid "One rule per line, for example: Tue-Fri 10:00-18:00"
+msgstr ""
+
+#: admin/settings.php:226
+msgid "Price range"
+msgstr ""
+
+#: admin/settings.php:226
+msgid "For example $$ — leave empty if it does not apply."
+msgstr ""
+
+#: admin/settings.php:227
+msgid "Social profiles"
+msgstr ""
+
+#: admin/settings.php:227
+msgid ""
+"One URL per line. Published as sameAs so search engines can connect the "
+"profiles to this site."
+msgstr ""
+
+#: admin/settings.php:231
+msgid "Titles and sharing"
+msgstr ""
+
+#: admin/settings.php:233
+msgid "Title separator"
+msgstr ""
+
+#: admin/settings.php:234
+msgid "Breadcrumb separator"
+msgstr ""
+
+#: admin/settings.php:235
+msgid "Site name in structured data"
+msgstr ""
+
+#: admin/settings.php:235
+msgid "Leave empty to use the WordPress site title."
+msgstr ""
+
+#: admin/settings.php:236
+msgid "Default title template"
+msgstr ""
+
+#: admin/settings.php:236
+#, php-format
+msgid ""
+"Variables: %%title%%, %%sitename%%, %%sep%%, %%page%%, %%excerpt%%, "
+"%%category%%, %%currentyear%%."
+msgstr ""
+
+#: admin/settings.php:238
+msgid "Default share image URL"
+msgstr ""
+
+#: admin/settings.php:239
+msgid "X / Twitter handle"
+msgstr ""
+
+#: admin/settings.php:242 admin/settings.php:539
+msgid "Webmaster verification"
+msgstr ""
+
+#: admin/settings.php:245
+msgid ""
+"Codes and files for Google, Bing, Yandex, Meta, Pinterest and any other "
+"console now have their own screen:"
+msgstr ""
+
+#: admin/settings.php:247
+msgid "SEO → Verification"
+msgstr ""
+
+#: admin/settings.php:253
+msgid ""
+"A plain-text summary of the site at /llms.txt, for assistants that read "
+"rather than crawl. Off by default: a file at the root of your domain is a "
+"decision, not a default."
+msgstr ""
+
+#: admin/settings.php:257
+msgid "Publish it at /llms.txt"
+msgstr ""
+
+#: admin/settings.php:259
+msgid "llms-full.txt"
+msgstr ""
+
+#: admin/settings.php:259
+msgid "Also publish the text of these pages at /llms-full.txt"
+msgstr ""
+
+#: admin/settings.php:260
+msgid "Opening paragraph"
+msgstr ""
+
+#: admin/settings.php:260
+msgid "Falls back to the front page description."
+msgstr ""
+
+#: admin/settings.php:262
+msgid "Include"
+msgstr ""
+
+#: admin/settings.php:308
+msgid "Content types"
+msgstr ""
+
+#: admin/settings.php:309
+msgid "Content archives"
+msgstr ""
+
+#: admin/settings.php:310
+msgid "Taxonomies"
+msgstr ""
+
+#: admin/settings.php:311
+msgid "Everything else"
+msgstr ""
+
+#: admin/settings.php:321
+msgid ""
+"Ticked means: keep out of search results. The list is built from this site, "
+"so the post types and taxonomies your theme and plugins created are all here."
+msgstr ""
+
+#: admin/settings.php:347
+msgid "Archives to switch off entirely"
+msgstr ""
+
+#: admin/settings.php:350
+msgid ""
+"Stronger than noindex: the archive stops existing and redirects to the front "
+"page. This is what Yoast calls \"disable\", and it is what all seven of our "
+"own sites had turned on for author and date archives."
+msgstr ""
+
+#: admin/settings.php:354 includes/class-robots.php:77
+msgid "Author archives"
+msgstr ""
+
+#: admin/settings.php:355 includes/class-robots.php:78
+msgid "Date archives"
+msgstr ""
+
+#: admin/settings.php:356
+msgid "Post format archives"
+msgstr ""
+
+#: admin/settings.php:357
+msgid "Attachment pages"
+msgstr ""
+
+#: admin/settings.php:371
+msgid "Yoast SEO is also active"
+msgstr ""
+
+#: admin/settings.php:374
+msgid ""
+"Lynbro SEO stays silent while Yoast SEO is active. On a network where Yoast "
+"is active for every site, choose here which one leads on this site: with the "
+"box ticked, Lynbro writes the title, meta tags, schema and sitemap here, and "
+"Yoast prints nothing on this site's pages. Yoast's data and its other sites "
+"are untouched; untick to give the site back to Yoast. Import Yoast's data "
+"first (Import tab)."
+msgstr ""
+
+#: admin/settings.php:381
+msgid "Lynbro SEO leads on this site"
+msgstr ""
+
+#: admin/settings.php:385
+msgid "Tell search engines at once (IndexNow)"
+msgstr ""
+
+#: admin/settings.php:388
+msgid ""
+"When a page is published or updated, send its address to IndexNow, which "
+"passes it on to Bing, Yandex, Seznam, Naver and the other engines that take "
+"part (Google does not). Off by default: it is a request to an outside "
+"service — see External Services in the readme. Only a public site in "
+"production sends anything."
+msgstr ""
+
+#: admin/settings.php:395
+msgid "Send new and updated pages to IndexNow"
+msgstr ""
+
+#: admin/settings.php:404
+#, php-format
+msgid "Last sent %1$s: %2$s — answer %3$s."
+msgstr ""
+
+#: admin/settings.php:535
+msgid "Saved. The tags and files are live now — run the check in the console."
+msgstr ""
+
+#: admin/settings.php:542
+msgid ""
+"Prove to search engines and ad platforms that this site is yours. Paste "
+"either the code or the whole meta tag the console shows you — both work. The "
+"tags are printed in the head of every page."
+msgstr ""
+
+#: admin/settings.php:545
+msgid "Google Search Console"
+msgstr ""
+
+#: admin/settings.php:545
+msgid "HTML tag method: google-site-verification."
+msgstr ""
+
+#: admin/settings.php:546
+msgid "Google HTML file name"
+msgstr ""
+
+#: admin/settings.php:546
+msgid ""
+"Optional, for the HTML file method — for example google1234abcd.html. The "
+"file is answered at the root of the site; nothing is uploaded."
+msgstr ""
+
+#: admin/settings.php:547
+msgid "Google HTML file contents"
+msgstr ""
+
+#: admin/settings.php:547
+msgid ""
+"The one line inside the file Google gave you. Leave empty to use the "
+"standard line built from the file name."
+msgstr ""
+
+#: admin/settings.php:548
+msgid "Bing Webmaster Tools"
+msgstr ""
+
+#: admin/settings.php:548
+msgid "Meta tag method: msvalidate.01."
+msgstr ""
+
+#: admin/settings.php:551
+msgid "BingSiteAuth.xml"
+msgstr ""
+
+#: admin/settings.php:551
+msgid ""
+"Optional, for the XML file method. Paste the whole file or just the code "
+"inside <user>; it is answered at /BingSiteAuth.xml."
+msgstr ""
+
+#: admin/settings.php:552
+msgid "Yandex Webmaster"
+msgstr ""
+
+#: admin/settings.php:552
+msgid "Meta tag method: yandex-verification."
+msgstr ""
+
+#: admin/settings.php:553
+msgid "Meta (Facebook) domain verification"
+msgstr ""
+
+#: admin/settings.php:553
+msgid ""
+"From Business Settings → Brand safety → Domains: facebook-domain-"
+"verification."
+msgstr ""
+
+#: admin/settings.php:554
+msgid "Pinterest"
+msgstr ""
+
+#: admin/settings.php:554
+msgid "From Settings → Claimed accounts: p:domain_verify."
+msgstr ""
+
+#: admin/settings.php:567
+msgid "Any other console"
+msgstr ""
+
+#: admin/settings.php:568
+msgid ""
+"For a service without its own field above — Ahrefs, Apple, Seznam, Naver, "
+"Baidu, an ad platform. Only the name and the code are kept from what you "
+"paste, so nothing here can run as script."
+msgstr ""
+
+#: admin/settings.php:570
+msgid "Extra verification meta tags"
+msgstr ""
+
+#: admin/settings.php:570
+msgid ""
+"One per line: paste the whole <meta name=\"…\" content=\"…\"> tag the "
+"console shows you, or \"name code\". Up to 20."
+msgstr ""
+
+#: admin/settings.php:571
+msgid "Extra verification files"
+msgstr ""
+
+#: admin/settings.php:571
+msgid ""
+"One per line: file-name.html | the one line inside the file. .html or .txt "
+"only; the file is answered at the root of the site, nothing is uploaded. Up "
+"to 10."
+msgstr ""
+
+#: admin/settings.php:584
+msgid "Answered right now:"
+msgstr ""
+
+#: includes/class-ai.php:90
+msgid "The assistant is switched off."
+msgstr ""
+
+#: includes/class-ai.php:126
+msgid "The model returned an empty answer."
+msgstr ""
+
+#: includes/class-ai.php:133
+msgid "The model did not return valid JSON."
+msgstr ""
+
+#: includes/class-ai.php:163
+msgid ""
+"The assistant needs WordPress 7.0 or newer, which lets you connect an AI "
+"provider under Settings → Connectors. Everything else in the plugin works "
+"without it."
+msgstr ""
+
+#: includes/class-ai.php:177
+msgid ""
+"No AI provider that can write text is connected yet. Open Settings → "
+"Connectors, connect one (for example OpenAI, Google or Anthropic) and try "
+"again."
+msgstr ""
+
+#: includes/class-assistant.php:67
+msgid ""
+"Nothing identifies the publisher, so search engines see pages with no owner. "
+"The site title is the safe first answer."
+msgstr ""
+
+#: includes/class-assistant.php:79
+msgid ""
+"The theme already has a site logo. Naming it in the Organization data is "
+"what puts a logo next to the site in search results."
+msgstr ""
+
+#: includes/class-assistant.php:90
+msgid ""
+"The front page has no description of its own and the tagline is empty, so "
+"the snippet is whatever Google picks from the page."
+msgstr ""
+
+#: includes/class-assistant.php:104
+msgid ""
+"One author writes everything here, so the author archive repeats the blog "
+"page word for word."
+msgstr ""
+
+#: includes/class-assistant.php:114
+msgid ""
+"Date archives list the same posts again, ordered by month. They compete with "
+"the posts themselves."
+msgstr ""
+
+#: includes/class-assistant.php:124
+msgid ""
+"The post-format archive is a theme detail, not a page anyone searches for."
+msgstr ""
+
+#: includes/class-assistant.php:142
+#, php-format
+msgid ""
+"“%s” holds building blocks for the page builder. Those URLs render without a "
+"theme and should not be indexed."
+msgstr ""
+
+#: includes/class-assistant.php:159
+#, php-format
+msgid ""
+"%d published page has no description of its own, so its snippet is guesswork."
+msgid_plural ""
+"%d published pages have no description of their own, so their snippets are "
+"guesswork."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-assistant.php:304
+#, php-format
+msgid "Written from the text of “%s”, which had no description."
+msgstr ""
+
+#: includes/class-breadcrumbs.php:54
+msgid "Home"
+msgstr ""
+
+#: includes/class-breadcrumbs.php:101
+#, php-format
+msgid "Search for “%s”"
+msgstr ""
+
+#: includes/class-breadcrumbs.php:108
+msgid "Page not found"
+msgstr ""
+
+#: includes/class-breadcrumbs.php:269
+msgid "Breadcrumb"
+msgstr ""
+
+#: includes/class-meta-box.php:27
+#, php-format
+msgid ""
+"Replaces the browser title for this URL. Around 50–60 characters. Variables "
+"such as %%title%% and %%sitename%% work here."
+msgstr ""
+
+#: includes/class-meta-box.php:32
+msgid ""
+"Used as the search snippet and for link previews. Around 120–155 characters."
+msgstr ""
+
+#: includes/class-meta-box.php:36
+msgid "Focus keyphrase"
+msgstr ""
+
+#: includes/class-meta-box.php:37
+msgid ""
+"Kept for your own notes and imported from Yoast. The plugin does not grade "
+"your writing."
+msgstr ""
+
+#: includes/class-meta-box.php:42
+msgid "Only when this page duplicates another one. Leave empty otherwise."
+msgstr ""
+
+#: includes/class-meta-box.php:47
+msgid "Shown when the page is shared. Falls back to the SEO title."
+msgstr ""
+
+#: includes/class-meta-box.php:52
+msgid "Shown when the page is shared. Falls back to the meta description."
+msgstr ""
+
+#: includes/class-meta-box.php:56
+msgid "Social image URL"
+msgstr ""
+
+#: includes/class-meta-box.php:57
+msgid "Falls back to the featured image, then to the site-wide default."
+msgstr ""
+
+#: includes/class-meta-box.php:86
+msgid "SEO — Lynbro"
+msgstr ""
+
+#: includes/class-meta-box.php:165 includes/class-meta-box.php:257
+msgid "Search engines"
+msgstr ""
+
+#: includes/class-meta-box.php:167
+msgid "Keep this page out of search results (noindex)"
+msgstr ""
+
+#: includes/class-meta-box.php:169
+msgid "Do not follow links from this page (nofollow)"
+msgstr ""
+
+#: includes/class-meta-box.php:177
+msgid "Title as it will render:"
+msgstr ""
+
+#: includes/class-meta-box.php:259
+msgid "Keep this archive out of search results"
+msgstr ""
+
+#: includes/class-robots.php:79
+msgid "Search results"
+msgstr ""
+
+#: includes/class-robots.php:80
+msgid "404 pages"
+msgstr ""
+
+#: includes/class-robots.php:81
+msgid "Page 2 and beyond of any archive"
+msgstr ""
+
+#: includes/class-settings.php:453
+msgid ""
+"That is not a Google verification file name. It looks like "
+"google1234abcd.html — the previous value was kept."
+msgstr ""
+
+#: includes/class-settings.php:470
+msgid ""
+"No user code was found in the BingSiteAuth.xml you pasted — the previous "
+"value was kept."
+msgstr ""
+
+#: includes/class-vars.php:158
+#, php-format
+msgid "Page %d"
+msgstr ""
+
+#: includes/legacy-guard.php:140
+#, php-format
+msgid ""
+"This is the previous version of Lynbro SEO. Lynbro SEO Schema has replaced "
+"it and uses the same settings and the same per-page titles and descriptions. "
+"Remove the folder %s with your host's file manager, FTP or SSH rather than "
+"with Delete here: its uninstall erases the shared settings. Lynbro SEO "
+"Schema keeps a backup and puts them back if that happens."
+msgstr ""
+
+#: includes/legacy-guard.php:188
+#, php-format
+msgid ""
+"Your SEO settings were deleted by another plugin on %s and have been "
+"restored from the backup. Nothing for you to do."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:310
+#: includes/lynbro-core/lynbro-core.php:311
+msgid "Our plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:467
+msgid "Image Optimizer"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:468
+msgid ""
+"Convert to WebP and AVIF, right-size oversized images and lazy-load them — "
+"all on your own server."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:471
+msgid "AI Studio"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:472
+msgid ""
+"Write and illustrate posts with AI on your own OpenAI key — at cost, with no "
+"credits in between."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:475
+msgid "Analytics"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:476
+msgid ""
+"Self-hosted, cookieless analytics with funnels. Visitor data never leaves "
+"your database."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:479
+msgid "Tags"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:480
+msgid ""
+"GA4, Tag Manager, Google Ads, Meta Pixel and more without code — each tag "
+"waits for consent."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:483
+msgid "Forms"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:484
+msgid ""
+"Forms with entries saved for free and no cap, conditional logic checked "
+"server-side, and signed webhooks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:487
+msgid "Verify"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:488
+msgid ""
+"Catch mistyped e-mail domains and bad phone numbers, and confirm them with a "
+"one-time code by e-mail or SMS."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:491
+msgid "Cache"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:492
+msgid ""
+"Reliable purging for an nginx FastCGI cache and a Redis object cache, with "
+"every purge verified against the cache itself."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:495
+msgid "Booking"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:496
+msgid ""
+"Appointment booking for one business on your own server: services, staff, "
+"schedules, reminders and a one-click move from Amelia."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:499
+msgid "Translate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:500
+msgid ""
+"Run your site in several languages, with machine translation on your own "
+"OpenAI key — nothing metered, nothing sold by the word."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:503
+msgid "Contact Buttons"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:504
+msgid ""
+"WhatsApp, Messenger, phone and live chat in one fast button — chat scripts "
+"load only when a visitor asks."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:507
+msgid "Shield"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:508
+msgid ""
+"Security headers, HTTPS with HSTS, a small firewall against injection probes "
+"and the hardening switches every site needs."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:511
+msgid "Anti-Spam"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:512
+msgid ""
+"Spam checks that run on your own server. No account, no subscription, every "
+"block says why — and a held message is never lost."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:515
+msgid "Login Guard"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:516
+msgid ""
+"Move wp-login.php, limit failed sign-ins and add app-based two-factor — with "
+"three ways back in."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:519
+msgid "Cookie Consent"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:520
+msgid ""
+"A GDPR and ePrivacy banner with Consent Mode v2, an equally prominent Reject "
+"button and 35 languages."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:523
+msgid "Activity Log"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:524
+msgid ""
+"Who did what, when and from where — written down on your own server, "
+"searchable, exportable, and deleted on your schedule."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:527
+msgid "Data Retention"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:528
+msgid ""
+"Find where personal data actually sits in your database, then delete it on a "
+"schedule — with a dry run before every deletion."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:531
+msgid "Accessibility"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:532
+msgid ""
+"Scan every page against WCAG 2.2 AA and fix what can be fixed safely. No "
+"overlay, no page limit."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:535
+msgid "Site Check"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:536
+msgid ""
+"A free website check for your visitors: HTTPS, headers, cookies before "
+"consent, accessibility, SPF/DKIM/DMARC — report on screen."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:540
+msgid ""
+"Lean SEO with free LocalBusiness schema, sitemaps and social cards. Nothing "
+"phones home."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:543
+msgid "SMTP Mailer"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:544
+msgid ""
+"WordPress email through your own SMTP server — with an email log, resend, a "
+"backup connection and failure alerts."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:547
+msgid "Newsletter"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:548
+msgid ""
+"Self-hosted newsletters with safe sending: consent records, a test after the "
+"last edit and approval by typing the exact recipient count."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:551
+msgid "Social Feed"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:552
+msgid ""
+"An Instagram feed on your site without a Meta token stored in WordPress."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:555
+msgid "Reviews Cache"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:556
+msgid "Show your Google reviews without putting an API key in WordPress."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:559
+msgid "Links"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:560
+msgid ""
+"Find broken links and manage redirects on your own server, with the reason "
+"for every verdict."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:563
+msgid "Danadresse Autofill"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:564
+msgid ""
+"Danish address autocomplete and validation for WooCommerce, WPForms, "
+"Gravity, Fluent, Formidable and EDD."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:567
+msgid "Soge Lookup"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:568
+msgid ""
+"Look up Danish vehicles (DMR) and companies (CVR) by plate, VIN or CVR "
+"number."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:571
+msgid "CVR Checkout"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:572
+msgid ""
+"Danish B2B checkout for WooCommerce: CVR company autofill, CVR/EU-VAT (VIES) "
+"validation and an EAN/GLN field."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:575
+msgid "Danish Shipping"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:576
+msgid ""
+"Free pickup point selection for PostNord and GLS Denmark at the WooCommerce "
+"checkout, plus clean shipping methods."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:579
+msgid "API Auth"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:580
+msgid ""
+"JSON Web Tokens for the REST API that you can actually revoke, with scopes "
+"and a journal of refusals."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:780
+#: includes/lynbro-core/lynbro-core.php:1550
+#: includes/lynbro-core/lynbro-core.php:1755
+#: includes/lynbro-core/lynbro-core.php:1781
+msgid "Insufficient permissions."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:791
+msgid "Lynbro plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:792
+msgid ""
+"Generous, privacy-first WordPress plugins — built in Denmark. Free cores, no "
+"credits, your data stays on your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:799
+msgid "More from Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:800
+msgid ""
+"The rest of the suite. What is already on this site is marked; nothing "
+"installs without you asking for it."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:824
+msgid "Active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:826
+msgid "Installed"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:828
+msgid "On WordPress.org"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:830
+msgid "Coming soon"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:837
+msgid "Activate"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:839
+#: includes/lynbro-core/lynbro-core.php:1463
+msgid "Install now"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:842
+#: includes/lynbro-core/lynbro-core.php:1467
+msgid "View on WordPress.org"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:844
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "Learn more"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:853
+msgid "About Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:854
+msgid ""
+"Lynbro builds genuinely free, privacy-first WordPress plugins with generous "
+"free cores — no credits, no paywalls on the essentials, your data on your "
+"own site. Made in Denmark."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:856
+msgid "Visit Lynbro"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:857
+msgid "Suggest a feature or report a bug"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:859
+msgid ""
+"Feedback opens our public roadmap on plugins.lynbro.dk in a new tab — "
+"nothing is sent from your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:885
+#, php-format
+msgid ""
+"Shared Lynbro components v%1$s, provided by %2$s (newest of %3$d versions on "
+"this site)."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1350
+#, php-format
+msgid "Is %s doing its job?"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1354
+msgid ""
+"You have used it for a couple of weeks now. If it works for you, a short "
+"review on WordPress.org helps other site owners find it — honest ones, "
+"critical ones included."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1356
+msgid ""
+"You have used it for a couple of weeks now. If it works for you — or if "
+"something is missing — tell us on our public roadmap. That is how we decide "
+"what to build next."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1361
+msgid "Write a review"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1361
+#: includes/lynbro-core/lynbro-core.php:1363
+#: includes/lynbro-core/lynbro-core.php:1369
+#: includes/lynbro-core/lynbro-core.php:1467
+#: includes/lynbro-core/lynbro-core.php:1469
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1363
+msgid "Share feedback"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1365
+msgid "Maybe later"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1366
+msgid "Don't ask again"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1369
+msgid "Something not working? Ask for help"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1423
+msgid "WooCommerce is active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1424
+msgid "a form plugin is active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1425
+msgid "the site is set up for Denmark"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1426
+msgid "comments are open"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1427
+msgid "tracking tags are active"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1428
+msgid "visitors can create accounts"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1437
+msgid "Suggested because %l."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1491
+#: includes/lynbro-core/lynbro-core.php:1522
+msgid "Suggested for this site"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1492
+msgid "Hide suggestions"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1494
+msgid ""
+"Other Lynbro plugins that fit what this site uses. Nothing is installed "
+"unless you click."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1495
+msgid "All Lynbro plugins"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1523
+msgid ""
+"Picked from what this site already uses — read on this site, nothing is sent "
+"anywhere."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1642
+msgid "Tools"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1643
+msgid ""
+"Export this plugin&#8217;s settings as a JSON backup, or reset them to "
+"defaults. 100% local — nothing leaves your site."
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1649
+msgid "Export settings (JSON)"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1651
+msgid "Reset all settings to defaults?"
+msgstr ""
+
+#: includes/lynbro-core/lynbro-core.php:1655
+msgid "Reset to defaults"
+msgstr ""
+
+#. Plugin Name of the plugin
+#: lynbro-seo-schema.php
+msgid "Lynbro SEO Schema"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: lynbro-seo-schema.php
+msgid "https://plugins.lynbro.dk/lynbro-seo-schema"
+msgstr ""
+
+#. Description of the plugin
+#: lynbro-seo-schema.php
+msgid "Titles, meta descriptions, OpenGraph, canonical URLs, breadcrumbs, indexing rules, sitemap and a full schema.org graph — plus webmaster verification, a one-click import from Yoast SEO and an optional llms.txt. Everything free, nothing gated."
+msgstr ""
+
+#. Author of the plugin
+#: lynbro-seo-schema.php
+msgid "LynBro ApS"
+msgstr ""
+
+#. Author URI of the plugin
+#: lynbro-seo-schema.php
+msgid "https://lynbro.dk"
+msgstr ""
